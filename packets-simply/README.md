@@ -2,7 +2,7 @@
 
 ![Packets: Data in Small Envelopes (How the Internet Works, No Experience Needed)](img/thumbnail.jpg)
 
-**Video:** coming soon on the [channel](https://www.youtube.com/@production-devops).
+**Video:** https://youtu.be/z8RxtUQc_1Y
 
 A photo, a video, a whole web page: none of them crosses the internet in one piece. This lesson of How the Internet Works, Simply explains packets with the postal service: a big parcel split into many small numbered envelopes. What is written on each one, why small envelopes are better, why they can take different roads and arrive out of order, and what happens when one gets lost. No terminal, nothing to install, no experience needed. Every new word is explained on screen. The challenge and its solution are in the demos repo.
 

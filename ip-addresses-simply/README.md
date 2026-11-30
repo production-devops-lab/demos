@@ -2,7 +2,7 @@
 
 ![Addresses for Computers: IP Addresses (How the Internet Works, No Experience Needed)](img/thumbnail.jpg)
 
-**Video:** coming soon on the [channel](https://www.youtube.com/@production-devops).
+**Video:** https://youtu.be/zpSsm9c7Kdw
 
 A letter without an address never arrives, and data between computers is no different. This lesson of How the Internet Works, Simply explains the IP address with the postal service: what it is, how to read four numbers with dots, why every envelope carries two addresses, why an address must be unique, and why your own address can change. At the end you will know why we almost never type these numbers. No terminal, nothing to install, no experience needed. Every new word is explained on screen. The challenge and its solution are in the demos repo.
 

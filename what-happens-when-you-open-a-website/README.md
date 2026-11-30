@@ -2,7 +2,7 @@
 
 ![What Happens When You Open a Website (How the Internet Works, No Experience Needed)](img/thumbnail.jpg)
 
-**Video:** coming soon on the [channel](https://www.youtube.com/@production-devops).
+**Video:** https://youtu.be/sr7a3Yum6rM
 
 You type a name, press Enter, and a page appears in about a second. What happened in that second? This first lesson of How the Internet Works, Simply follows one visit to a small online shop, step by step, with pictures and one everyday comparison: the postal service. A name becomes an address, a request travels there in small envelopes, and an answer comes back. At the end you can tell the whole trip in five steps. No terminal, nothing to install, no experience needed. Every new word is explained on screen. The challenge and its solution are in the demos repo.
 

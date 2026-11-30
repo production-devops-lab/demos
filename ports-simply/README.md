@@ -2,7 +2,7 @@
 
 ![Ports: Which Program Answers (How the Internet Works, No Experience Needed)](img/thumbnail.jpg)
 
-**Video:** coming soon on the [channel](https://www.youtube.com/@production-devops).
+**Video:** https://youtu.be/Mwz46broR68
 
 One server can run a web shop, a mail service and a remote login at the same time, all behind one address. So which program gets your request? This lesson of How the Internet Works, Simply explains ports with the postal service: the department inside an office building. The well-known numbers, the port on your side of the conversation, what happens when nobody is listening, and what the colon in an address like shop.example:8080 means. No terminal, nothing to install, no experience needed. Every new word is explained on screen. The challenge and its solution are in the demos repo.
 

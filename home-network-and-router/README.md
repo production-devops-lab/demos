@@ -2,7 +2,7 @@
 
 ![Your Home Network and the Router (How the Internet Works, No Experience Needed)](img/thumbnail.jpg)
 
-**Video:** coming soon on the [channel](https://www.youtube.com/@production-devops).
+**Video:** https://youtu.be/oGrcjJicm6Y
 
 At home, a laptop, two phones and a TV all use the internet, yet your home has only one address on the internet. How? This lesson of How the Internet Works, Simply explains the home network and the router with the postal service: the building's internal mail and its mailroom. Private and public addresses, who hands out addresses at home, and the trick the router plays with return addresses so every answer finds the right device. No terminal, nothing to install, no experience needed. Every new word is explained on screen. The challenge and its solution are in the demos repo.
 

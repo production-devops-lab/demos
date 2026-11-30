@@ -2,7 +2,7 @@
 
 ![Names for People: DNS (How the Internet Works, No Experience Needed)](img/thumbnail.jpg)
 
-**Video:** coming soon on the [channel](https://www.youtube.com/@production-devops).
+**Video:** https://youtu.be/KeoFofXZaJ0
 
 You never type four numbers to visit a shop: you type a name. Who turns that name into an address? This lesson of How the Internet Works, Simply explains DNS, the address book of the internet, with the postal service: domain names read from the right, the resolver that looks names up for you, the saved answers that make it fast, and what you see when the address book is wrong or out of date. No terminal, nothing to install, no experience needed. Every new word is explained on screen. The challenge and its solution are in the demos repo.
 

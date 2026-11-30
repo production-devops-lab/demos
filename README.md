@@ -7,6 +7,7 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | Video | Folder |
 |---|---|
 | [A Kubernetes Cluster, Drawn: Nodes, Control Plane and Desired State](https://youtu.be/_y6uve9tst0) | [`a-cluster-drawn/`](a-cluster-drawn/) |
+| A Green Container Is Not Proof: Verify Every Change End to End | [`a-green-container-is-not-proof/`](a-green-container-is-not-proof/) |
 | [An AI Wrote My Bash Script. Review It Before You Run It](https://youtu.be/rzynBynomqw) | [`ai-bash-review/`](ai-bash-review/) |
 | [The AI Blamed HSTS. The Real Bug Was http:// on a TLS Port](https://youtu.be/tEtOMVB1q9Y) | [`ai-blamed-hsts/`](ai-blamed-hsts/) |
 | [I Asked an AI for an Ansible Playbook. 6 Bugs a Senior Engineer Would Catch](https://youtu.be/lwxMEYYR5uk) | [`ai-playbook-review/`](ai-playbook-review/) |
@@ -34,6 +35,7 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | [Bash trap: Clean Up Temp Files and Locks, Even When Your Script Fails](https://youtu.be/GlXI4k3eUhM) | [`bash-trap-cleanup/`](bash-trap-cleanup/) |
 | Branches, Drawn (Git from Zero, No Experience Needed) | [`branches-drawn/`](branches-drawn/) |
 | [Build Your RHCE Practice Lab, Step by Step (Control Node + Two Managed Nodes)](https://youtu.be/kgIILpgiMD0) | [`build-your-rhce-practice-lab/`](build-your-rhce-practice-lab/) |
+| Linux Capabilities, Simply: Read Every Log Without Being Root | [`capabilities-read-logs-without-root/`](capabilities-read-logs-without-root/) |
 | Choosing What to Save: git add (Git from Zero, No Experience Needed) | [`choosing-what-to-save-git-add/`](choosing-what-to-save-git-add/) |
 | Clients and Servers: Who Asks, Who Answers (How the Internet Works, No Experience Needed) | [`clients-and-servers/`](clients-and-servers/) |
 | [Kubernetes Cluster DNS: CoreDNS, Search Domains and the ndots Trap](https://youtu.be/MpY4h2UqGC0) | [`cluster-dns/`](cluster-dns/) |
@@ -49,7 +51,7 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | [Kubernetes Deployments: Delete Your Pods and Watch Them Come Back (No Experience Needed)](https://youtu.be/IQ2pr3L07nI) | [`deployments-keep-your-app-running/`](deployments-keep-your-app-running/) |
 | [What a DevOps or SRE Engineer Does All Day (DevOps from Zero, No Experience Needed)](https://youtu.be/sFWueWjE9UA) | [`devops-sre-engineer-day/`](devops-sre-engineer-day/) |
 | [Your DevOps Learning Map: Where to Go Next (DevOps from Zero, No Experience Needed)](https://youtu.be/Mce83mdFlW8) | [`devops-zero-learning-map/`](devops-zero-learning-map/) |
-| Names for People: DNS (How the Internet Works, No Experience Needed) | [`dns-simply/`](dns-simply/) |
+| [Names for People: DNS (How the Internet Works, No Experience Needed)](https://youtu.be/KeoFofXZaJ0) | [`dns-simply/`](dns-simply/) |
 | [Ethernet Frames and MAC Addresses, Field by Field (EtherType, MTU, tcpdump -e)](https://youtu.be/QkC51XTzi4U) | [`ethernet-frames-and-mac/`](ethernet-frames-and-mac/) |
 | Exit Codes: Did It Work? (Shell Scripting from Zero) | [`exit-codes-did-it-work/`](exit-codes-did-it-work/) |
 | Expired, Wrong Name, Untrusted: What to Check (HTTPS and Certificates, No Experience Needed) | [`expired-wrong-name-untrusted/`](expired-wrong-name-untrusted/) |
@@ -59,7 +61,7 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | [From Code to Users: the Journey of an App (DevOps from Zero, No Experience Needed)](https://youtu.be/7AdM3nJM8ic) | [`from-code-to-users/`](from-code-to-users/) |
 | [Getting a Linux Terminal on Your Computer: Windows, Mac or Browser (No Experience Needed)](https://youtu.be/VypQL1AVYEk) | [`getting-a-linux-terminal/`](getting-a-linux-terminal/) |
 | GitHub: Your Repository Online (Git from Zero, No Experience Needed) | [`github-your-repository-online/`](github-your-repository-online/) |
-| Your Home Network and the Router (How the Internet Works, No Experience Needed) | [`home-network-and-router/`](home-network-and-router/) |
+| [Your Home Network and the Router (How the Internet Works, No Experience Needed)](https://youtu.be/oGrcjJicm6Y) | [`home-network-and-router/`](home-network-and-router/) |
 | [How a Kubernetes Cluster Is Built: kubeadm, Certificates and kubeconfig](https://youtu.be/COD5qqO0emI) | [`how-a-cluster-is-built/`](how-a-cluster-is-built/) |
 | [How Ansible Really Works: SSH, Python and Idempotency, Step by Step](https://youtu.be/U0oEk5AXrZA) | [`how-ansible-works/`](how-ansible-works/) |
 | [How Ansible Works, Drawn: Control Node, SSH and Modules (No Experience Needed)](https://youtu.be/0dZMvQpGprg) | [`how-ansible-works-drawn/`](how-ansible-works-drawn/) |
@@ -70,7 +72,7 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | Where Next: What You Can Do Now (HTTPS and Certificates, No Experience Needed) | [`https-zero-where-next/`](https-zero-where-next/) |
 | [kubectl create vs apply: Stop Your Cluster Drifting From Git](https://youtu.be/FgkpneZH1Yc) | [`imperative-vs-declarative/`](imperative-vs-declarative/) |
 | [Inside kube-proxy: EndpointSlices and the iptables Rules Behind a Service](https://youtu.be/bqstkiMNRA0) | [`inside-kube-proxy/`](inside-kube-proxy/) |
-| Addresses for Computers: IP Addresses (How the Internet Works, No Experience Needed) | [`ip-addresses-simply/`](ip-addresses-simply/) |
+| [Addresses for Computers: IP Addresses (How the Internet Works, No Experience Needed)](https://youtu.be/zpSsm9c7Kdw) | [`ip-addresses-simply/`](ip-addresses-simply/) |
 | [IPv4 Addresses, Subnets and CIDR Without Fear (Masks, Prefixes, VLSM, Aggregation)](https://youtu.be/OQYk657Ft9Q) | [`ipv4-addresses-subnets-cidr/`](ipv4-addresses-subnets-cidr/) |
 | [The IPv4 Header, Field by Field: Version, TTL, Flags, Checksum and Options in a Real Capture](https://youtu.be/O3kp6UMCmRI) | [`ipv4-header-field-by-field/`](ipv4-header-field-by-field/) |
 | [Jobs, Signals and Priorities: fg, bg, kill, nohup, nice and renice](https://youtu.be/7eEUWhu8-FA) | [`jobs-signals-priorities/`](jobs-signals-priorities/) |
@@ -81,6 +83,7 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | [Stop Scrolling kubectl Output: custom-columns, jsonpath and --sort-by](https://youtu.be/lHxPHbiN8dc) | [`kubectl-output-anatomy/`](kubectl-output-anatomy/) |
 | [Liveness vs Readiness vs Startup Probes: Stop Killing Healthy Pods](https://youtu.be/IBvgdNBOyB8) | [`kubernetes-probes/`](kubernetes-probes/) |
 | [Putting It Together: Your First Terminal Mission (No Experience Needed)](https://youtu.be/Jei3xD7To7Y) | [`linux-zero-putting-it-together/`](linux-zero-putting-it-together/) |
+| Why Is My Log Agent Running as Root? (Production Case Files) | [`log-agent-running-as-root/`](log-agent-running-as-root/) |
 | [A Log Health Check Script Your Monitoring Can Trust (Exit Codes 0, 1, 2)](https://youtu.be/dDuTM5zzXaY) | [`log-health-check/`](log-health-check/) |
 | Logs and Errors: Let It Explain, You Decide (AI for Ops: the Safe Basics) | [`logs-and-errors-you-decide/`](logs-and-errors-you-decide/) |
 | [Is Production Healthy? Logs, Metrics and Alerts (DevOps from Zero, No Experience Needed)](https://youtu.be/nCQOsEF2hcc) | [`logs-metrics-alerts/`](logs-metrics-alerts/) |
@@ -90,13 +93,14 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | [Ansible Plays, become and serial: One Playbook, Many Groups, Rolling Batches](https://youtu.be/NYSKGVOSk7Y) | [`multiple-plays-and-become/`](multiple-plays-and-become/) |
 | [Is It the Network, TLS or the App? 3 Commands That Tell You](https://youtu.be/mdFgxKXBI8g) | [`network-tls-or-app/`](network-tls-or-app/) |
 | Never Paste Secrets: What Not to Share with AI (AI for Ops: the Safe Basics) | [`never-paste-secrets/`](never-paste-secrets/) |
-| Packets: Data in Small Envelopes (How the Internet Works, No Experience Needed) | [`packets-simply/`](packets-simply/) |
+| The no-new-privileges Trap: When Hardening Breaks Your Agent | [`no-new-privileges-trap/`](no-new-privileges-trap/) |
+| [Packets: Data in Small Envelopes (How the Internet Works, No Experience Needed)](https://youtu.be/z8RxtUQc_1Y) | [`packets-simply/`](packets-simply/) |
 | [Linux Permissions and Ownership: rwx, chmod, chown, umask, setuid, setgid and sticky](https://youtu.be/HKb_dzHXP_I) | [`permissions-and-ownership/`](permissions-and-ownership/) |
 | [Your Logs Vanish After Reboot? Make journald Persistent (the Right Way)](https://youtu.be/_TfFevUPuqE) | [`persistent-journald/`](persistent-journald/) |
 | [Pipes, Redirection and Expansion: What the Shell Does Before Your Command Runs](https://youtu.be/qaRT-9rcPek) | [`pipes-redirection-expansion/`](pipes-redirection-expansion/) |
 | [What Really Happens When You Create a Pod](https://youtu.be/ppFUJIgkOdQ) | [`pod-lifecycle/`](pod-lifecycle/) |
 | [Anatomy of a Production-Ready podman run (Every Flag Explained)](https://youtu.be/wJY6khjU9C8) | [`podman-run-anatomy/`](podman-run-anatomy/) |
-| Ports: Which Program Answers (How the Internet Works, No Experience Needed) | [`ports-simply/`](ports-simply/) |
+| [Ports: Which Program Answers (How the Internet Works, No Experience Needed)](https://youtu.be/Mwz46broR68) | [`ports-simply/`](ports-simply/) |
 | [Linux Processes: ps, top, PID and PPID, /proc and Process States](https://youtu.be/S2wUDmImysI) | [`processes-ps-top-proc/`](processes-ps-top-proc/) |
 | Pull Requests: Asking for a Review (Git from Zero, No Experience Needed) | [`pull-requests-asking-for-review/`](pull-requests-asking-for-review/) |
 | [Kubernetes from Zero, Putting It Together: a Whole App From One File](https://youtu.be/gwV3gvYsIPE) | [`putting-it-together-and-where-next/`](putting-it-together-and-where-next/) |
@@ -143,7 +147,7 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | [What a Terminal Is, and Why Engineers Use It (No Experience Needed)](https://youtu.be/XuecCojmTTw) | [`what-a-terminal-is/`](what-a-terminal-is/) |
 | What an AI Assistant Is, and What It Is Not (AI for Ops: the Safe Basics) | [`what-an-ai-assistant-is/`](what-an-ai-assistant-is/) |
 | [What DevOps Actually Means, Explained Simply (DevOps from Zero, No Experience Needed)](https://youtu.be/IjJT5EMIXSY) | [`what-devops-actually-means/`](what-devops-actually-means/) |
-| What Happens When You Open a Website (How the Internet Works, No Experience Needed) | [`what-happens-when-you-open-a-website/`](what-happens-when-you-open-a-website/) |
+| [What Happens When You Open a Website (How the Internet Works, No Experience Needed)](https://youtu.be/sr7a3Yum6rM) | [`what-happens-when-you-open-a-website/`](what-happens-when-you-open-a-website/) |
 | [What Is Here? Listing a Folder with ls (No Experience Needed)](https://youtu.be/6gc0EF4u0H4) | [`what-is-here-ls/`](what-is-here-ls/) |
 | [What Linux Really Is: Kernel, Distributions and Which One to Pick](https://youtu.be/Z2CeWyJcuKk) | [`what-linux-really-is/`](what-linux-really-is/) |
 | What the Padlock Means (HTTPS and Certificates, No Experience Needed) | [`what-the-padlock-means/`](what-the-padlock-means/) |
