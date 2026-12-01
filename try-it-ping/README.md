@@ -2,7 +2,7 @@
 
 ![Try It: ping (How the Internet Works, No Experience Needed)](img/thumbnail.jpg)
 
-**Video:** coming soon on the [channel](https://www.youtube.com/@production-devops).
+**Video:** https://youtu.be/E2OFBxcqpBA
 
 Is that computer there, and does it answer? One small command tells you: ping. In this last lesson of How the Internet Works, Simply you run your first network command for real: first on your own computer, then on a second machine in a small lab, then on an address that nobody answers. We read every line of the output: the replies, the envelope numbers, the round-trip time in milliseconds and the packet loss, and we see why no answer does not always mean a machine is down. You need a terminal (Linux, macOS or WSL on Windows); every new word is explained on screen. The challenge and its solution are in the demos repo.
 

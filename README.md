@@ -37,7 +37,7 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | [Build Your RHCE Practice Lab, Step by Step (Control Node + Two Managed Nodes)](https://youtu.be/kgIILpgiMD0) | [`build-your-rhce-practice-lab/`](build-your-rhce-practice-lab/) |
 | Linux Capabilities, Simply: Read Every Log Without Being Root | [`capabilities-read-logs-without-root/`](capabilities-read-logs-without-root/) |
 | Choosing What to Save: git add (Git from Zero, No Experience Needed) | [`choosing-what-to-save-git-add/`](choosing-what-to-save-git-add/) |
-| Clients and Servers: Who Asks, Who Answers (How the Internet Works, No Experience Needed) | [`clients-and-servers/`](clients-and-servers/) |
+| [Clients and Servers: Who Asks, Who Answers (How the Internet Works, No Experience Needed)](https://youtu.be/8gHCM1211hs) | [`clients-and-servers/`](clients-and-servers/) |
 | [Kubernetes Cluster DNS: CoreDNS, Search Domains and the ndots Trap](https://youtu.be/MpY4h2UqGC0) | [`cluster-dns/`](cluster-dns/) |
 | [CN Is Dead, SAN Rules: Why Your Browser Rejects a "Valid" Certificate](https://youtu.be/4VyL2i0PN-w) | [`cn-vs-san/`](cn-vs-san/) |
 | Common Browser Errors, Explained (HTTPS and Certificates, No Experience Needed) | [`common-browser-errors/`](common-browser-errors/) |
@@ -138,7 +138,7 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | [Editing Files in Linux: vim Essentials, nano and Config Files](https://youtu.be/gkKHpBAjBOg) | [`text-files-and-editors/`](text-files-and-editors/) |
 | [The Linux Filesystem Tree: /etc, /var, /proc, Paths and ls -l Explained](https://youtu.be/or3EGe7yHjk) | [`the-filesystem-tree/`](the-filesystem-tree/) |
 | The TLS 1.3 Handshake, Step by Step | [`tls13-handshake-step-by-step/`](tls13-handshake-step-by-step/) |
-| Try It: ping (How the Internet Works, No Experience Needed) | [`try-it-ping/`](try-it-ping/) |
+| [Try It: ping (How the Internet Works, No Experience Needed)](https://youtu.be/E2OFBxcqpBA) | [`try-it-ping/`](try-it-ping/) |
 | [Saving Every Version: Version Control in One Picture (DevOps from Zero, No Experience Needed)](https://youtu.be/ofcOzjv-UW0) | [`version-control-in-one-picture/`](version-control-in-one-picture/) |
 | [VLANs, Bonding and Tunnels on Linux: the 802.1Q Tag, Failover and the MTU Tax](https://youtu.be/GwgKeZRzkCw) | [`vlans-bonding-and-tunnels/`](vlans-bonding-and-tunnels/) |
 | What a Certificate Proves (HTTPS and Certificates, No Experience Needed) | [`what-a-certificate-proves/`](what-a-certificate-proves/) |

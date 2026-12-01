@@ -2,7 +2,7 @@
 
 ![Clients and Servers: Who Asks, Who Answers (How the Internet Works, No Experience Needed)](img/thumbnail.jpg)
 
-**Video:** coming soon on the [channel](https://www.youtube.com/@production-devops).
+**Video:** https://youtu.be/8gHCM1211hs
 
 Your browser asks, the shop answers. But is a server a special kind of computer? This lesson of How the Internet Works, Simply explains clients and servers with the postal service: the person who writes the request letter, and the office that answers it. Who speaks first, what a request and a response carry, what 200 and 404 mean, why one server can answer many clients, and why the same computer can be a client and a server at once. No terminal, nothing to install, no experience needed. Every new word is explained on screen. The challenge and its solution are in the demos repo.
 
