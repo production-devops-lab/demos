@@ -2,7 +2,7 @@
 
 ![What the Padlock Means (HTTPS and Certificates, No Experience Needed)](img/thumbnail.jpg)
 
-**Video:** coming soon on the [channel](https://www.youtube.com/@production-devops).
+**Video:** https://youtu.be/-5DK5ozE4u4
 
 You see a small padlock next to a website's address. What does it really promise, and what does it never promise? This first lesson of HTTPS and Certificates, Simply answers with pictures and one everyday comparison, the postal service: a sealed letter, sent to a site whose ID card was checked. You learn the two promises of the padlock, the one thing it never tells you, and what "Not secure" means. No terminal, nothing to install, no experience needed. Every new word is explained on screen. The challenge and its solution are in the demos repo.
 

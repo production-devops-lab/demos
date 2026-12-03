@@ -2,7 +2,7 @@
 
 ![What a Certificate Proves (HTTPS and Certificates, No Experience Needed)](img/thumbnail.jpg)
 
-**Video:** coming soon on the [channel](https://www.youtube.com/@production-devops).
+**Video:** https://youtu.be/EzlPzeQyclI
 
 A sealed letter is no use if you seal it for an impostor. So how does your browser know it really reached the shop, and not someone pretending? This lesson of HTTPS and Certificates, Simply explains the website's ID card, the certificate, with pictures and the postal service comparison: what is written on it, the two matching keys behind it, how your browser checks it in a fraction of a second, and what a certificate does not prove. No terminal, nothing to install, no experience needed. Every new word is explained on screen. The challenge and its solution are in the demos repo.
 

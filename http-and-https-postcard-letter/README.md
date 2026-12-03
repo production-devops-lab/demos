@@ -2,7 +2,7 @@
 
 ![HTTP and HTTPS: a Postcard and a Sealed Letter (HTTPS and Certificates, No Experience Needed)](img/thumbnail.jpg)
 
-**Video:** coming soon on the [channel](https://www.youtube.com/@production-devops).
+**Video:** https://youtu.be/4L2QylvxcJE
 
 The same request can travel as a postcard that anyone on the way can read, or as a sealed letter that nobody can. That is the difference between HTTP and HTTPS. This lesson of HTTPS and Certificates, Simply follows one visit to a small online shop, step by step, with pictures: what HTTP shows to the café Wi-Fi, how TLS seals the same letter, what a visit over HTTPS looks like, and what people on the way can still see, even with the seal. No terminal, nothing to install, no experience needed. Every new word is explained on screen. The challenge and its solution are in the demos repo.
 

@@ -2,7 +2,7 @@
 
 ![Common Browser Errors, Explained (HTTPS and Certificates, No Experience Needed)](img/thumbnail.jpg)
 
-**Video:** coming soon on the [channel](https://www.youtube.com/@production-devops).
+**Video:** https://youtu.be/OKaoyaO1Zro
 
 Sometimes your browser stops you with a full-page warning about a website's certificate. Most of these warnings come from three causes: an expired certificate, a certificate with someone else's name, or one signed by an office your browser does not trust. This lesson of HTTPS and Certificates, Simply explains each one with drawn, fictional warning pages and the postal service comparison: what the clue word in the error code means, why it happens, what you should do, and the one button you should almost never press. No terminal, nothing to install, no experience needed. The challenge and its solution are in the demos repo.
 

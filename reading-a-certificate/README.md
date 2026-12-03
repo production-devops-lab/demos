@@ -2,7 +2,7 @@
 
 ![Reading a Certificate (HTTPS and Certificates, No Experience Needed)](img/thumbnail.jpg)
 
-**Video:** coming soon on the [channel](https://www.youtube.com/@production-devops).
+**Video:** https://youtu.be/LSB44mO6Wnk
 
 Every website's ID card can be read: who it is for, who signed it, and until when it is valid. This lesson of HTTPS and Certificates, Simply shows where to find the certificate in a browser, drawn with fictional names, then reads a real test certificate in a terminal with one command, openssl x509, taken apart piece by piece: -subject, -issuer and -dates, then all three together. You need a terminal (Linux, macOS or WSL on Windows), or just watch. Every new word is explained on screen. The script that makes the test certificates, the challenge and its solution are in the demos repo.
 

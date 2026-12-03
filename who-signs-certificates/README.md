@@ -2,7 +2,7 @@
 
 ![Who Signs Certificates (HTTPS and Certificates, No Experience Needed)](img/thumbnail.jpg)
 
-**Video:** coming soon on the [channel](https://www.youtube.com/@production-devops).
+**Video:** https://youtu.be/bOFkLKtFNhg
 
 Anyone can print an ID card at home. So why does your browser believe the one a website shows? This lesson of HTTPS and Certificates, Simply explains who signs certificates, with pictures and the postal service comparison: the certificate authority, the office that issues ID cards; how a site proves it owns its name; the chain, where one office vouches for the next; and the trust store, the list of offices your browser already trusts. At the end: what happens when an office breaks the rules. No terminal, nothing to install, no experience needed. The challenge and its solution are in the demos repo.
 

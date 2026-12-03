@@ -40,7 +40,7 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | [Clients and Servers: Who Asks, Who Answers (How the Internet Works, No Experience Needed)](https://youtu.be/8gHCM1211hs) | [`clients-and-servers/`](clients-and-servers/) |
 | [Kubernetes Cluster DNS: CoreDNS, Search Domains and the ndots Trap](https://youtu.be/MpY4h2UqGC0) | [`cluster-dns/`](cluster-dns/) |
 | [CN Is Dead, SAN Rules: Why Your Browser Rejects a "Valid" Certificate](https://youtu.be/4VyL2i0PN-w) | [`cn-vs-san/`](cn-vs-san/) |
-| Common Browser Errors, Explained (HTTPS and Certificates, No Experience Needed) | [`common-browser-errors/`](common-browser-errors/) |
+| [Common Browser Errors, Explained (HTTPS and Certificates, No Experience Needed)](https://youtu.be/OKaoyaO1Zro) | [`common-browser-errors/`](common-browser-errors/) |
 | [Common YAML Mistakes, and How to Spot Them with yamllint (YAML from Zero, No Experience Needed)](https://youtu.be/8hxBcURCN88) | [`common-yaml-mistakes/`](common-yaml-mistakes/) |
 | [What a Container Really Is: Namespaces and cgroups by Hand](https://youtu.be/i7dqLhTH69c) | [`containers-by-hand/`](containers-by-hand/) |
 | [Containers in Five Minutes: Image, Container, Registry (No Experience Needed)](https://youtu.be/knb2b9KIfmw) | [`containers-in-five-minutes/`](containers-in-five-minutes/) |
@@ -68,7 +68,7 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | [How the Internet Is Layered: Encapsulation on a Real Packet (Linux Lab, tcpdump)](https://youtu.be/RuLUmcPWsA0) | [`how-the-internet-is-layered/`](how-the-internet-is-layered/) |
 | [How the Shell Reads Your Command: Builtins, PATH, Aliases and History](https://youtu.be/h1M-xueelQE) | [`how-the-shell-reads-a-command/`](how-the-shell-reads-a-command/) |
 | [HSTS Explained: Why You Can't Click "Proceed Anyway"](https://youtu.be/3qI4BNjC8Y8) | [`hsts-explained/`](hsts-explained/) |
-| HTTP and HTTPS: a Postcard and a Sealed Letter (HTTPS and Certificates, No Experience Needed) | [`http-and-https-postcard-letter/`](http-and-https-postcard-letter/) |
+| [HTTP and HTTPS: a Postcard and a Sealed Letter (HTTPS and Certificates, No Experience Needed)](https://youtu.be/4L2QylvxcJE) | [`http-and-https-postcard-letter/`](http-and-https-postcard-letter/) |
 | Where Next: What You Can Do Now (HTTPS and Certificates, No Experience Needed) | [`https-zero-where-next/`](https-zero-where-next/) |
 | [kubectl create vs apply: Stop Your Cluster Drifting From Git](https://youtu.be/FgkpneZH1Yc) | [`imperative-vs-declarative/`](imperative-vs-declarative/) |
 | [Inside kube-proxy: EndpointSlices and the iptables Rules Behind a Service](https://youtu.be/bqstkiMNRA0) | [`inside-kube-proxy/`](inside-kube-proxy/) |
@@ -105,7 +105,7 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | Pull Requests: Asking for a Review (Git from Zero, No Experience Needed) | [`pull-requests-asking-for-review/`](pull-requests-asking-for-review/) |
 | [Kubernetes from Zero, Putting It Together: a Whole App From One File](https://youtu.be/gwV3gvYsIPE) | [`putting-it-together-and-where-next/`](putting-it-together-and-where-next/) |
 | [Kubernetes ResourceQuota and LimitRange: Why Your Pods Never Start](https://youtu.be/M9SgQ6mohgc) | [`quotas-and-limitranges/`](quotas-and-limitranges/) |
-| Reading a Certificate (HTTPS and Certificates, No Experience Needed) | [`reading-a-certificate/`](reading-a-certificate/) |
+| [Reading a Certificate (HTTPS and Certificates, No Experience Needed)](https://youtu.be/LSB44mO6Wnk) | [`reading-a-certificate/`](reading-a-certificate/) |
 | [Reading a File in the Linux Terminal: cat (No Experience Needed)](https://youtu.be/ddac_s75KIA) | [`reading-a-file-cat/`](reading-a-file-cat/) |
 | [Mistakes Are Safe: Reading Linux Error Messages (No Experience Needed)](https://youtu.be/WBxiIK5GOJA) | [`reading-error-messages/`](reading-error-messages/) |
 | [Reading Real Files: a Kubernetes Pod and an Ansible Playbook (YAML from Zero, No Experience Needed)](https://youtu.be/sQrZBF39Hhw) | [`reading-real-yaml-files/`](reading-real-yaml-files/) |
@@ -141,7 +141,7 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | [Try It: ping (How the Internet Works, No Experience Needed)](https://youtu.be/E2OFBxcqpBA) | [`try-it-ping/`](try-it-ping/) |
 | [Saving Every Version: Version Control in One Picture (DevOps from Zero, No Experience Needed)](https://youtu.be/ofcOzjv-UW0) | [`version-control-in-one-picture/`](version-control-in-one-picture/) |
 | [VLANs, Bonding and Tunnels on Linux: the 802.1Q Tag, Failover and the MTU Tax](https://youtu.be/GwgKeZRzkCw) | [`vlans-bonding-and-tunnels/`](vlans-bonding-and-tunnels/) |
-| What a Certificate Proves (HTTPS and Certificates, No Experience Needed) | [`what-a-certificate-proves/`](what-a-certificate-proves/) |
+| [What a Certificate Proves (HTTPS and Certificates, No Experience Needed)](https://youtu.be/EzlPzeQyclI) | [`what-a-certificate-proves/`](what-a-certificate-proves/) |
 | [What a Config File Is, Explained Simply (YAML from Zero, No Experience Needed)](https://youtu.be/8R_rYwjGKic) | [`what-a-config-file-is/`](what-a-config-file-is/) |
 | What a Script Is: Commands in a File (Shell Scripting from Zero) | [`what-a-script-is/`](what-a-script-is/) |
 | [What a Terminal Is, and Why Engineers Use It (No Experience Needed)](https://youtu.be/XuecCojmTTw) | [`what-a-terminal-is/`](what-a-terminal-is/) |
@@ -150,10 +150,10 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | [What Happens When You Open a Website (How the Internet Works, No Experience Needed)](https://youtu.be/sr7a3Yum6rM) | [`what-happens-when-you-open-a-website/`](what-happens-when-you-open-a-website/) |
 | [What Is Here? Listing a Folder with ls (No Experience Needed)](https://youtu.be/6gc0EF4u0H4) | [`what-is-here-ls/`](what-is-here-ls/) |
 | [What Linux Really Is: Kernel, Distributions and Which One to Pick](https://youtu.be/Z2CeWyJcuKk) | [`what-linux-really-is/`](what-linux-really-is/) |
-| What the Padlock Means (HTTPS and Certificates, No Experience Needed) | [`what-the-padlock-means/`](what-the-padlock-means/) |
+| [What the Padlock Means (HTTPS and Certificates, No Experience Needed)](https://youtu.be/-5DK5ozE4u4) | [`what-the-padlock-means/`](what-the-padlock-means/) |
 | What TLS Really Protects (and What It Doesn't) | [`what-tls-really-protects/`](what-tls-really-protects/) |
 | [Where Am I? Your First Linux Command, pwd (No Experience Needed)](https://youtu.be/5yPFsSyusTU) | [`where-am-i-pwd/`](where-am-i-pwd/) |
-| Who Signs Certificates (HTTPS and Certificates, No Experience Needed) | [`who-signs-certificates/`](who-signs-certificates/) |
+| [Who Signs Certificates (HTTPS and Certificates, No Experience Needed)](https://youtu.be/bOFkLKtFNhg) | [`who-signs-certificates/`](who-signs-certificates/) |
 | Why AI Answers Can Be Wrong and Sound Right (AI for Ops: the Safe Basics) | [`why-ai-sounds-right-when-wrong/`](why-ai-sounds-right-when-wrong/) |
 | [Why Automate? Ten Servers by Hand (Ansible from Zero, No Experience Needed)](https://youtu.be/ghkJtTYfEFs) | [`why-automate-ten-servers/`](why-automate-ten-servers/) |
 | [Why Kubernetes Exists: From One Server to Many (No Experience Needed)](https://youtu.be/oLztxycFOdg) | [`why-kubernetes-exists/`](why-kubernetes-exists/) |
