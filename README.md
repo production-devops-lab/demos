@@ -54,7 +54,7 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | [Names for People: DNS (How the Internet Works, No Experience Needed)](https://youtu.be/KeoFofXZaJ0) | [`dns-simply/`](dns-simply/) |
 | [Ethernet Frames and MAC Addresses, Field by Field (EtherType, MTU, tcpdump -e)](https://youtu.be/QkC51XTzi4U) | [`ethernet-frames-and-mac/`](ethernet-frames-and-mac/) |
 | Exit Codes: Did It Work? (Shell Scripting from Zero) | [`exit-codes-did-it-work/`](exit-codes-did-it-work/) |
-| Expired, Wrong Name, Untrusted: What to Check (HTTPS and Certificates, No Experience Needed) | [`expired-wrong-name-untrusted/`](expired-wrong-name-untrusted/) |
+| [Expired, Wrong Name, Untrusted: What to Check (HTTPS and Certificates, No Experience Needed)](https://youtu.be/_kyG35sqFlw) | [`expired-wrong-name-untrusted/`](expired-wrong-name-untrusted/) |
 | [The find -o Bug Almost Everyone Writes (and the One-Character Fix)](https://youtu.be/CeFtExfmAZM) | [`find-or-precedence/`](find-or-precedence/) |
 | Your First Script and the Shebang (Shell Scripting from Zero) | [`first-script-and-shebang/`](first-script-and-shebang/) |
 | [Forwarding and Routing Tables: Default Route, Longest Prefix Match and ip_forward, on a Real Router](https://youtu.be/RWdOY3A0nXY) | [`forwarding-and-routing-tables/`](forwarding-and-routing-tables/) |
@@ -69,7 +69,7 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | [How the Shell Reads Your Command: Builtins, PATH, Aliases and History](https://youtu.be/h1M-xueelQE) | [`how-the-shell-reads-a-command/`](how-the-shell-reads-a-command/) |
 | [HSTS Explained: Why You Can't Click "Proceed Anyway"](https://youtu.be/3qI4BNjC8Y8) | [`hsts-explained/`](hsts-explained/) |
 | [HTTP and HTTPS: a Postcard and a Sealed Letter (HTTPS and Certificates, No Experience Needed)](https://youtu.be/4L2QylvxcJE) | [`http-and-https-postcard-letter/`](http-and-https-postcard-letter/) |
-| Where Next: What You Can Do Now (HTTPS and Certificates, No Experience Needed) | [`https-zero-where-next/`](https-zero-where-next/) |
+| [Where Next: What You Can Do Now (HTTPS and Certificates, No Experience Needed)](https://youtu.be/XaLhSf_tQ2Y) | [`https-zero-where-next/`](https-zero-where-next/) |
 | [kubectl create vs apply: Stop Your Cluster Drifting From Git](https://youtu.be/FgkpneZH1Yc) | [`imperative-vs-declarative/`](imperative-vs-declarative/) |
 | [Inside kube-proxy: EndpointSlices and the iptables Rules Behind a Service](https://youtu.be/bqstkiMNRA0) | [`inside-kube-proxy/`](inside-kube-proxy/) |
 | [Addresses for Computers: IP Addresses (How the Internet Works, No Experience Needed)](https://youtu.be/zpSsm9c7Kdw) | [`ip-addresses-simply/`](ip-addresses-simply/) |
@@ -137,7 +137,7 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | Test Before You Trust: Run It Somewhere Safe (AI for Ops: the Safe Basics) | [`test-before-you-trust/`](test-before-you-trust/) |
 | [Editing Files in Linux: vim Essentials, nano and Config Files](https://youtu.be/gkKHpBAjBOg) | [`text-files-and-editors/`](text-files-and-editors/) |
 | [The Linux Filesystem Tree: /etc, /var, /proc, Paths and ls -l Explained](https://youtu.be/or3EGe7yHjk) | [`the-filesystem-tree/`](the-filesystem-tree/) |
-| The TLS 1.3 Handshake, Step by Step | [`tls13-handshake-step-by-step/`](tls13-handshake-step-by-step/) |
+| [The TLS 1.3 Handshake, Step by Step](https://youtu.be/APC7KBXIiVc) | [`tls13-handshake-step-by-step/`](tls13-handshake-step-by-step/) |
 | [Try It: ping (How the Internet Works, No Experience Needed)](https://youtu.be/E2OFBxcqpBA) | [`try-it-ping/`](try-it-ping/) |
 | [Saving Every Version: Version Control in One Picture (DevOps from Zero, No Experience Needed)](https://youtu.be/ofcOzjv-UW0) | [`version-control-in-one-picture/`](version-control-in-one-picture/) |
 | [VLANs, Bonding and Tunnels on Linux: the 802.1Q Tag, Failover and the MTU Tax](https://youtu.be/GwgKeZRzkCw) | [`vlans-bonding-and-tunnels/`](vlans-bonding-and-tunnels/) |
@@ -151,7 +151,7 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | [What Is Here? Listing a Folder with ls (No Experience Needed)](https://youtu.be/6gc0EF4u0H4) | [`what-is-here-ls/`](what-is-here-ls/) |
 | [What Linux Really Is: Kernel, Distributions and Which One to Pick](https://youtu.be/Z2CeWyJcuKk) | [`what-linux-really-is/`](what-linux-really-is/) |
 | [What the Padlock Means (HTTPS and Certificates, No Experience Needed)](https://youtu.be/-5DK5ozE4u4) | [`what-the-padlock-means/`](what-the-padlock-means/) |
-| What TLS Really Protects (and What It Doesn't) | [`what-tls-really-protects/`](what-tls-really-protects/) |
+| [What TLS Really Protects (and What It Doesn't)](https://youtu.be/oywkLJBSQ-4) | [`what-tls-really-protects/`](what-tls-really-protects/) |
 | [Where Am I? Your First Linux Command, pwd (No Experience Needed)](https://youtu.be/5yPFsSyusTU) | [`where-am-i-pwd/`](where-am-i-pwd/) |
 | [Who Signs Certificates (HTTPS and Certificates, No Experience Needed)](https://youtu.be/bOFkLKtFNhg) | [`who-signs-certificates/`](who-signs-certificates/) |
 | Why AI Answers Can Be Wrong and Sound Right (AI for Ops: the Safe Basics) | [`why-ai-sounds-right-when-wrong/`](why-ai-sounds-right-when-wrong/) |

@@ -2,7 +2,7 @@
 
 ![Where Next: What You Can Do Now (HTTPS and Certificates, No Experience Needed)](img/thumbnail.jpg)
 
-**Video:** coming soon on the [channel](https://www.youtube.com/@production-devops).
+**Video:** https://youtu.be/XaLhSf_tQ2Y
 
 You can now read the padlock, a website's certificate and the browser's warnings. This last lesson of HTTPS and Certificates, Simply puts the whole course in one picture: one HTTPS visit from start to end, the three checks your browser makes, and every new word in post office terms, from the postcard and the sealed letter to the office that vouches for the office. Then: what you can do now, and where to go next, the course TLS & HTTPS Troubleshooting for DevOps. No terminal, nothing to install. The challenge and its solution are in the demos repo.
 

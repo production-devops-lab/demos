@@ -2,7 +2,7 @@
 
 ![Expired, Wrong Name, Untrusted: What to Check (HTTPS and Certificates, No Experience Needed)](img/thumbnail.jpg)
 
-**Video:** coming soon on the [channel](https://www.youtube.com/@production-devops).
+**Video:** https://youtu.be/_kyG35sqFlw
 
 Three sites, three certificate warnings: which check failed for each? This lesson of HTTPS and Certificates, Simply reads three broken test certificates in a terminal with the one command from lesson five, openssl x509 with -subject, -issuer and -dates, and finds the cause of each: an expired card, a card with someone else's name, and a card that signed itself. For each one: what to fix. You need a terminal (Linux, macOS or WSL on Windows), or just watch. The script that makes the test certificates, a fourth card to check, and the solution are in the demos repo.
 

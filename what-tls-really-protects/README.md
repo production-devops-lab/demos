@@ -2,7 +2,7 @@
 
 ![What TLS Really Protects (and What It Doesn't)](img/thumbnail.jpg)
 
-**Video:** coming soon on the [channel](https://www.youtube.com/@production-devops).
+**Video:** https://youtu.be/oywkLJBSQ-4
 
 The padlock means TLS is on. But what does TLS really protect, and what does it leave in plain sight? We connect to a small lab HTTPS server with one command, openssl s_client, built up one piece at a time: first an encrypted connection we cannot trust yet, then a trusted certificate, then the right name. Then the surprise: a perfect padlock on a look-alike shop. Lesson 1 of TLS & PKI in Practice; every command runs in a lab you can rebuild from the demos repo, with the challenge and its solution.
 

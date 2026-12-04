@@ -2,7 +2,7 @@
 
 ![The TLS 1.3 Handshake, Step by Step](img/thumbnail.jpg)
 
-**Video:** coming soon on the [channel](https://www.youtube.com/@production-devops).
+**Video:** https://youtu.be/APC7KBXIiVc
 
 What really happens in the first milliseconds of an HTTPS connection? We draw the TLS 1.3 handshake message by message, then see the real messages with openssl s_client -msg, look inside the ClientHello with -trace (the site name and the key share), and compare with TLS 1.2 to see why the old handshake needed two round trips. Lesson 2 of TLS & PKI in Practice; the lab, the challenge and its solution are in the demos repo.
 
