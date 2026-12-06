@@ -1,0 +1,30 @@
+# Mock Exam 1, challenge: task 5 (about 5 minutes). An original practice task, not a real exam question.
+#
+# Task: on all prod hosts, write /etc/acme-app.info with one line, "<hostname> runs <distribution>",
+# taken from facts. A second run must report changed=0.
+#
+# Run it in the lesson folder, after tasks 1 to 4. group_vars/db/vault.yml is encrypted since task 4,
+# and node02 is in db, so the run needs the vault password file too:
+#
+#   ansible-playbook challenge-solution.yml --vault-password-file ~/.vault-pass.txt
+#   # first run:  changed=1 on node01 and node02
+#   ansible-playbook challenge-solution.yml --vault-password-file ~/.vault-pass.txt
+#   # second run: changed=0 on both (idempotent)
+#   ssh node01 cat /etc/acme-app.info
+#   # node01 runs Ubuntu      (our lab nodes are Ubuntu; on RHEL it says RedHat)
+#   ssh node02 cat /etc/acme-app.info
+#   # node02 runs Ubuntu
+#
+# Without --vault-password-file the play stops before any task: "no vault secrets found".
+# Notes:
+# - gather_facts stays on (the default): the task needs facts.
+# - become comes from ansible.cfg ([privilege_escalation] become = true, task 1): /etc needs root.
+# - ansible_facts['hostname'], not the old ansible_hostname: recent versions warn about the old names.
+- name: Task 5 - host info from facts
+  hosts: prod
+  tasks:
+    - name: Write the info file
+      ansible.builtin.copy:
+        dest: /etc/acme-app.info
+        content: "{{ ansible_facts['hostname'] }} runs {{ ansible_facts['distribution'] }}\n"
+        mode: "0644"

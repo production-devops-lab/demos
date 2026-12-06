@@ -115,6 +115,8 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | [Kubernetes Requests, Limits and QoS: Throttling, OOM and Eviction](https://youtu.be/2_-RIsJVjlE) | [`requests-limits-qos/`](requests-limits-qos/) |
 | Reviewing AI Output Like a Code Review (AI for Ops: the Safe Basics) | [`reviewing-ai-output/`](reviewing-ai-output/) |
 | [The RHCE Exam (EX294) Explained Simply: What It Asks and How It's Graded](https://youtu.be/csftUO5-KLg) | [`rhce-ex294-explained-simply/`](rhce-ex294-explained-simply/) |
+| [RHCE EX294 Mock Exam 1, Solved Step by Step (Original Tasks)](https://youtu.be/7WFErJnBsmM) | [`rhce-ex294-mock-exam-1/`](rhce-ex294-mock-exam-1/) |
+| [RHCE EX294 Objectives Map: Every Exam Topic and Where to Learn It](https://youtu.be/Ltdi5Q5AvfM) | [`rhce-ex294-objectives-map/`](rhce-ex294-objectives-map/) |
 | [The RHCE Exam (EX294) Explained, Plus a Lab You Can Build Today](https://youtu.be/Fih0METh0Lo) | [`rhce-exam-and-lab/`](rhce-exam-and-lab/) |
 | [Safe Kubernetes Rollouts: maxSurge, rollout status and rollout undo](https://youtu.be/I7LGVoCgWUo) | [`rollout-undo/`](rollout-undo/) |
 | [Run It Twice, Nothing Breaks: Idempotency in Ansible (No Experience Needed)](https://youtu.be/-RX6SD_syXc) | [`run-it-twice-nothing-breaks/`](run-it-twice-nothing-breaks/) |

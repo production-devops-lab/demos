@@ -1,0 +1,12 @@
+- name: Configure acme-app
+  hosts: prod
+  gather_facts: false
+  tasks:
+    - name: Write the port
+      ansible.builtin.copy:
+        dest: /etc/acme-app.conf
+        content: "port={{ app_port }}\n"
+      notify: Restart acme-app
+  handlers:
+    - name: Restart acme-app
+      ansible.builtin.shell: echo restarted >> /tmp/acme-app-restarts.log

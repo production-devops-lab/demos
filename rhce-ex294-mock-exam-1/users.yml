@@ -1,0 +1,11 @@
+- name: Accounts for acme-app
+  hosts: app
+  gather_facts: false
+  tasks:
+    - name: Group appadmins
+      ansible.builtin.group:
+        name: appadmins
+    - name: User deploy, in appadmins
+      ansible.builtin.user:
+        name: deploy
+        groups: appadmins

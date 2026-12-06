@@ -1,0 +1,9 @@
+- name: Prepare acme-app
+  hosts: web
+  become: true
+  gather_facts: false
+  tasks:
+    - name: Write the app config
+      ansible.builtin.copy:
+        dest: /etc/acme-app.conf
+        content: "version=1.0\n"
