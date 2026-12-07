@@ -1,0 +1,12 @@
+- name: Is acme-app configured?
+  hosts: prod
+  gather_facts: false
+  tasks:
+    - name: Look for the port line
+      ansible.builtin.command: grep -q '^port=' /etc/acme-app.conf
+      register: port_line
+      changed_when: false
+      failed_when: port_line.rc > 1
+    - name: Add the port line where it is missing
+      ansible.builtin.shell: echo 'port=8080' >> /etc/acme-app.conf
+      when: port_line.rc == 1

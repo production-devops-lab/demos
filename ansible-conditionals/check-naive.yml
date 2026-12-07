@@ -1,0 +1,6 @@
+- name: Is acme-app configured?
+  hosts: prod
+  gather_facts: false
+  tasks:
+    - name: Look for the port line
+      ansible.builtin.command: grep -q '^port=' /etc/acme-app.conf

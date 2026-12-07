@@ -14,6 +14,7 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | The Safe Loop, and Where Next (AI for Ops: the Safe Basics) | [`ai-zero-where-next/`](ai-zero-where-next/) |
 | [Ansible Ad Hoc Commands: command, shell, raw and One-Line Changes](https://youtu.be/rX_C5KA-WQM) | [`ansible-ad-hoc-commands/`](ansible-ad-hoc-commands/) |
 | [Preview Every Ansible Change Before It Happens: --check and --diff](https://youtu.be/bOFDCkKRoWc) | [`ansible-check-diff/`](ansible-check-diff/) |
+| Ansible Conditionals: when, failed_when and changed_when | [`ansible-conditionals/`](ansible-conditionals/) |
 | [Which ansible.cfg Is Ansible Really Using? Control Node Setup](https://youtu.be/I7rtw3gkGJo) | [`ansible-control-node-config/`](ansible-control-node-config/) |
 | [Ansible Facts: setup, ansible_facts, Custom Facts, Fact Cache and Magic Variables](https://youtu.be/J0207sLmDo0) | [`ansible-facts/`](ansible-facts/) |
 | [Ansible Handlers: Restart Only When Something Changed (notify, flush, listen)](https://youtu.be/9cPjV6htswg) | [`ansible-handlers/`](ansible-handlers/) |
@@ -50,6 +51,7 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | [What Happens When You Create a Pod: The Full Journey](https://youtu.be/Oe54tngxiyk) | [`create-a-pod-deep-dive/`](create-a-pod-deep-dive/) |
 | [Kubernetes Deployments: Delete Your Pods and Watch Them Come Back (No Experience Needed)](https://youtu.be/IQ2pr3L07nI) | [`deployments-keep-your-app-running/`](deployments-keep-your-app-running/) |
 | [What a DevOps or SRE Engineer Does All Day (DevOps from Zero, No Experience Needed)](https://youtu.be/sFWueWjE9UA) | [`devops-sre-engineer-day/`](devops-sre-engineer-day/) |
+| DevOps vs SRE: What's Really the Difference (Real Examples) | [`devops-vs-sre/`](devops-vs-sre/) |
 | [Your DevOps Learning Map: Where to Go Next (DevOps from Zero, No Experience Needed)](https://youtu.be/Mce83mdFlW8) | [`devops-zero-learning-map/`](devops-zero-learning-map/) |
 | [Names for People: DNS (How the Internet Works, No Experience Needed)](https://youtu.be/KeoFofXZaJ0) | [`dns-simply/`](dns-simply/) |
 | [Ethernet Frames and MAC Addresses, Field by Field (EtherType, MTU, tcpdump -e)](https://youtu.be/QkC51XTzi4U) | [`ethernet-frames-and-mac/`](ethernet-frames-and-mac/) |

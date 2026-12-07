@@ -1,0 +1,14 @@
+- name: Optional cache for acme-app
+  hosts: prod
+  tasks:
+    - name: Turn the cache on
+      ansible.builtin.copy:
+        dest: /etc/acme-app.cache
+        content: "cache=on\n"
+      when:
+        - acme_cache is defined
+        - acme_cache | bool
+    - name: RHEL family only
+      ansible.builtin.debug:
+        msg: "here dnf would install acme-cache"
+      when: ansible_facts['os_family'] == "RedHat"
