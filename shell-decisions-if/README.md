@@ -2,7 +2,7 @@
 
 ![Decisions: if (Shell Scripting from Zero)](img/thumbnail.jpg)
 
-**Video:** coming soon on the [channel](https://www.youtube.com/@production-devops).
+**Video:** https://youtu.be/zInNVCPuvpw
 
 Hand a script the wrong file and it crashes into an error. In this lesson of Shell Scripting from Zero the script looks before it reads: we ask a yes or no question with [ -f FILE ], take one road or the other with if, then and else, and close the fork with fi. First by hand, one piece at a time, then in our acme-app script, explained line by line and run three times: a real log, a missing one, and no argument at all. Every new word is explained on screen. The challenge and its solution are in the demos repo.
 

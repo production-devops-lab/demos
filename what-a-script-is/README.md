@@ -2,7 +2,7 @@
 
 ![What a Script Is: Commands in a File (Shell Scripting from Zero)](img/thumbnail.jpg)
 
-**Video:** coming soon on the [channel](https://www.youtube.com/@production-devops).
+**Video:** https://youtu.be/3CPvW13yfFQ
 
 Every morning you type the same commands to check an app, one at a time. A script is a file that holds those commands, so the computer can follow them for you, top to bottom, the same way every time. In this first lesson of Shell Scripting from Zero we put three commands you know in a file, read it with cat, and run it with bash. Every new word is explained on screen and every command runs for real. You only need the terminal basics from Linux from Zero. The challenge and its solution are in the demos repo.
 

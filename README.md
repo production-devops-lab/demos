@@ -58,7 +58,7 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | Exit Codes: Did It Work? (Shell Scripting from Zero) | [`exit-codes-did-it-work/`](exit-codes-did-it-work/) |
 | [Expired, Wrong Name, Untrusted: What to Check (HTTPS and Certificates, No Experience Needed)](https://youtu.be/_kyG35sqFlw) | [`expired-wrong-name-untrusted/`](expired-wrong-name-untrusted/) |
 | [The find -o Bug Almost Everyone Writes (and the One-Character Fix)](https://youtu.be/CeFtExfmAZM) | [`find-or-precedence/`](find-or-precedence/) |
-| Your First Script and the Shebang (Shell Scripting from Zero) | [`first-script-and-shebang/`](first-script-and-shebang/) |
+| [Your First Script and the Shebang (Shell Scripting from Zero)](https://youtu.be/yZtIlyYiwlI) | [`first-script-and-shebang/`](first-script-and-shebang/) |
 | [Forwarding and Routing Tables: Default Route, Longest Prefix Match and ip_forward, on a Real Router](https://youtu.be/RWdOY3A0nXY) | [`forwarding-and-routing-tables/`](forwarding-and-routing-tables/) |
 | [From Code to Users: the Journey of an App (DevOps from Zero, No Experience Needed)](https://youtu.be/7AdM3nJM8ic) | [`from-code-to-users/`](from-code-to-users/) |
 | [Getting a Linux Terminal on Your Computer: Windows, Mac or Browser (No Experience Needed)](https://youtu.be/VypQL1AVYEk) | [`getting-a-linux-terminal/`](getting-a-linux-terminal/) |
@@ -122,17 +122,17 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | [The RHCE Exam (EX294) Explained, Plus a Lab You Can Build Today](https://youtu.be/Fih0METh0Lo) | [`rhce-exam-and-lab/`](rhce-exam-and-lab/) |
 | [Safe Kubernetes Rollouts: maxSurge, rollout status and rollout undo](https://youtu.be/I7LGVoCgWUo) | [`rollout-undo/`](rollout-undo/) |
 | [Run It Twice, Nothing Breaks: Idempotency in Ansible (No Experience Needed)](https://youtu.be/-RX6SD_syXc) | [`run-it-twice-nothing-breaks/`](run-it-twice-nothing-breaks/) |
-| Running It: chmod +x (Shell Scripting from Zero) | [`running-it-chmod-x/`](running-it-chmod-x/) |
+| [Running It: chmod +x (Shell Scripting from Zero)](https://youtu.be/geM8LQ1XSBc) | [`running-it-chmod-x/`](running-it-chmod-x/) |
 | Saving a Version: git commit (Git from Zero, No Experience Needed) | [`saving-a-version-git-commit/`](saving-a-version-git-commit/) |
-| Arguments: Giving a Script Its Input (Shell Scripting from Zero) | [`script-arguments/`](script-arguments/) |
+| [Arguments: Giving a Script Its Input (Shell Scripting from Zero)](https://youtu.be/9flscol4Yx4) | [`script-arguments/`](script-arguments/) |
 | [Searching and Transforming Text: grep, cut, sort, uniq, sed and awk](https://youtu.be/5dL9ErXQNO4) | [`searching-and-transforming-text/`](searching-and-transforming-text/) |
 | [Servers, Clouds and Data Centers, Explained Simply (DevOps from Zero, No Experience Needed)](https://youtu.be/50m5bwn3Tuo) | [`servers-clouds-data-centers/`](servers-clouds-data-centers/) |
 | [Kubernetes Services in Depth: ClusterIP, NodePort, LoadBalancer, ExternalName](https://youtu.be/Yyi09M6G84o) | [`services-in-depth/`](services-in-depth/) |
 | [Kubernetes Services: One Stable Address for Changing Pods (No Experience Needed)](https://youtu.be/Ix-JkOakdTw) | [`services-one-stable-address/`](services-one-stable-address/) |
-| Decisions: if (Shell Scripting from Zero) | [`shell-decisions-if/`](shell-decisions-if/) |
+| [Decisions: if (Shell Scripting from Zero)](https://youtu.be/zInNVCPuvpw) | [`shell-decisions-if/`](shell-decisions-if/) |
 | Repeating: for (Shell Scripting from Zero) | [`shell-repeating-for/`](shell-repeating-for/) |
 | [Shell Variables, the Environment and Getting Help: export, .bashrc and man](https://youtu.be/ogYkJs7TGgg) | [`shell-variables-environment-help/`](shell-variables-environment-help/) |
-| Variables: Names for Values (Shell Scripting from Zero) | [`shell-variables-names-for-values/`](shell-variables-names-for-values/) |
+| [Variables: Names for Values (Shell Scripting from Zero)](https://youtu.be/IsPgAy9YcRs) | [`shell-variables-names-for-values/`](shell-variables-names-for-values/) |
 | Where Next: After Your First Scripts (Shell Scripting from Zero) | [`shell-zero-where-next/`](shell-zero-where-next/) |
 | A Small Real Script, Line by Line (Shell Scripting from Zero) | [`small-real-script-line-by-line/`](small-real-script-line-by-line/) |
 | [Special IP Addresses and IPv6 Notation (Private, Loopback, Link-Local, Multicast, Anycast)](https://youtu.be/7XofcM7P3dY) | [`special-addresses-and-ipv6/`](special-addresses-and-ipv6/) |
@@ -147,7 +147,7 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | [VLANs, Bonding and Tunnels on Linux: the 802.1Q Tag, Failover and the MTU Tax](https://youtu.be/GwgKeZRzkCw) | [`vlans-bonding-and-tunnels/`](vlans-bonding-and-tunnels/) |
 | [What a Certificate Proves (HTTPS and Certificates, No Experience Needed)](https://youtu.be/EzlPzeQyclI) | [`what-a-certificate-proves/`](what-a-certificate-proves/) |
 | [What a Config File Is, Explained Simply (YAML from Zero, No Experience Needed)](https://youtu.be/8R_rYwjGKic) | [`what-a-config-file-is/`](what-a-config-file-is/) |
-| What a Script Is: Commands in a File (Shell Scripting from Zero) | [`what-a-script-is/`](what-a-script-is/) |
+| [What a Script Is: Commands in a File (Shell Scripting from Zero)](https://youtu.be/3CPvW13yfFQ) | [`what-a-script-is/`](what-a-script-is/) |
 | [What a Terminal Is, and Why Engineers Use It (No Experience Needed)](https://youtu.be/XuecCojmTTw) | [`what-a-terminal-is/`](what-a-terminal-is/) |
 | What an AI Assistant Is, and What It Is Not (AI for Ops: the Safe Basics) | [`what-an-ai-assistant-is/`](what-an-ai-assistant-is/) |
 | [What DevOps Actually Means, Explained Simply (DevOps from Zero, No Experience Needed)](https://youtu.be/IjJT5EMIXSY) | [`what-devops-actually-means/`](what-devops-actually-means/) |

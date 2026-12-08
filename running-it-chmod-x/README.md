@@ -2,7 +2,7 @@
 
 ![Running It: chmod +x (Shell Scripting from Zero)](img/thumbnail.jpg)
 
-**Video:** coming soon on the [channel](https://www.youtube.com/@production-devops).
+**Video:** https://youtu.be/geM8LQ1XSBc
 
 You type ./check-app.sh and the terminal answers: Permission denied. In this lesson of Shell Scripting from Zero we read that error, look at a file's permissions with ls -l, and give the script its "allowed to run" stamp with chmod +x. Then the shebang from lesson 2 finally does its job, and the script runs like any other program. We also meet "command not found" and why ./ is needed. Every new word is explained on screen and every command runs for real. The challenge and its solution are in the demos repo.
 

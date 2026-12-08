@@ -2,7 +2,7 @@
 
 ![Your First Script and the Shebang (Shell Scripting from Zero)](img/thumbnail.jpg)
 
-**Video:** coming soon on the [channel](https://www.youtube.com/@production-devops).
+**Video:** https://youtu.be/yZtIlyYiwlI
 
 Almost every script you will ever read starts with the same strange line: #!/bin/bash. In this lesson of Shell Scripting from Zero we write our script properly: a text editor, the shebang line that says which program reads the file, and comments, the notes for people that bash skips. Then we find bash on the disk and run the script again. Every new word is explained on screen and every command runs for real. The challenge and its solution are in the demos repo.
 

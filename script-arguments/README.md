@@ -2,7 +2,7 @@
 
 ![Arguments: Giving a Script Its Input (Shell Scripting from Zero)](img/thumbnail.jpg)
 
-**Video:** coming soon on the [channel](https://www.youtube.com/@production-devops).
+**Video:** https://youtu.be/9flscol4Yx4
 
 Your script always reads the same log, and checking another one means editing the file. In this lesson of Shell Scripting from Zero you hand the script its input when you run it: an argument. We see where it lands ($1), change one line of our acme-app script, run it on two different logs, and then forget the argument on purpose to read the real error that follows. Every new word is explained on screen and every command runs for real. The challenge and its solution are in the demos repo.
 

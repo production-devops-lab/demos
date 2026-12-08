@@ -2,7 +2,7 @@
 
 ![Variables: Names for Values (Shell Scripting from Zero)](img/thumbnail.jpg)
 
-**Video:** coming soon on the [channel](https://www.youtube.com/@production-devops).
+**Video:** https://youtu.be/IsPgAy9YcRs
 
 Your script repeats the same name and the same long path, and changing one means hunting for every copy. In this lesson of Shell Scripting from Zero we give each value a name: a variable. We fill one and open it by hand, make the mistake every beginner makes (spaces around the equals sign), then use two variables in our acme-app script, explained line by line and run for real. Every new word is explained on screen. The challenge and its solution are in the demos repo.
 
