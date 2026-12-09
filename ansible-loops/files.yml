@@ -1,0 +1,16 @@
+- name: acme-app config files
+  hosts: app
+  gather_facts: false
+  tasks:
+    - name: Is each config file there?
+      ansible.builtin.stat:
+        path: "/etc/acme-app/{{ item }}"
+      loop: [app.conf, db.conf, cache.conf]
+      register: conf_files
+    - name: Report the missing ones
+      ansible.builtin.debug:
+        msg: "missing: {{ item.item }}"
+      loop: "{{ conf_files.results }}"
+      loop_control:
+        label: "{{ item.item }}"
+      when: not item.stat.exists

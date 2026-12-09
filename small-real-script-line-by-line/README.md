@@ -2,7 +2,7 @@
 
 ![A Small Real Script, Line by Line (Shell Scripting from Zero)](img/thumbnail.jpg)
 
-**Video:** coming soon on the [channel](https://www.youtube.com/@production-devops).
+**Video:** https://youtu.be/_ntV1f52mYA
 
 Eight lessons, eight ideas: now they work together in one small real script. In this lesson of Shell Scripting from Zero we read our finished acme-app log checker line by line: the shebang, comments that state its promise, variables, an argument, a decision with if, a for loop that counts INFO, WARN and ERROR lines, and exit codes that tell the truth. Then we run it three ways and learn a simple method to read any script you did not write. Every command runs for real. The challenge and its solution are in the demos repo.
 

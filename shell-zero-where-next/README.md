@@ -2,7 +2,7 @@
 
 ![Where Next: After Your First Scripts (Shell Scripting from Zero)](img/thumbnail.jpg)
 
-**Video:** coming soon on the [channel](https://www.youtube.com/@production-devops).
+**Video:** https://youtu.be/oSkN0usQL1I
 
 Ten lessons ago a script was a mystery; now you write one that checks a log, counts its lines and tells the truth with its exit code. In this last lesson of Shell Scripting from Zero we look back at the whole recipe card, run our acme-app script one last time, pick three habits to keep from day one, and plan how to practise. Then where to go next: Command Anatomy, to read any command you meet, and Bash for Production, for scripts that fail loudly. The final challenge and its solution are in the demos repo.
 

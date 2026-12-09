@@ -2,7 +2,7 @@
 
 ![DevOps vs SRE: What's Really the Difference (Real Examples)](img/thumbnail.jpg)
 
-**Video:** coming soon on the [channel](https://www.youtube.com/@production-devops).
+**Video:** https://youtu.be/jRGNceruzsQ
 
 DevOps vs SRE, explained with three real situations instead of definitions. DevOps is a way of working that any team can adopt; SRE is a way of running production with numbers: a reliability target (SLO), an error budget that decides when to slow down, and a limit on repetitive manual work (toil). We follow the same Friday release, the same nightly manual restart and the same 3 a.m. alert through both kinds of team, then decode what "DevOps Engineer" and "SRE" job ads really ask for, and the skills both share. The error-budget math is on screen: 99.9% over 30 days leaves 43 minutes.
 

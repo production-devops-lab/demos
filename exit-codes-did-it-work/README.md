@@ -2,7 +2,7 @@
 
 ![Exit Codes: Did It Work? (Shell Scripting from Zero)](img/thumbnail.jpg)
 
-**Video:** coming soon on the [channel](https://www.youtube.com/@production-devops).
+**Video:** https://youtu.be/beay_lSeucw
 
 Your script did its job, yet the computer is told it failed; it missed the log, yet the computer is told all is well. In this lesson of Shell Scripting from Zero we meet the exit code, the thumbs up or thumbs down every command leaves when it ends: 0 means it worked. We read it with $?, find out why our acme-app script gave the wrong answer twice, and fix it with exit 1 and exit 0. Every new word is explained on screen and every command runs for real. The challenge and its solution are in the demos repo.
 

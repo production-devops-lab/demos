@@ -1,0 +1,26 @@
+# Ansible Loops, challenge. An original practice task, not a real exam question.
+#
+# Task: on node01, create /srv/acme/logs, /srv/acme/data and /srv/acme/tmp with ONE loop (mode 0755),
+# and print "logs: 1 of 3", "data: 2 of 3", "tmp: 3 of 3" using loop_control index_var.
+#
+#   ansible-playbook challenge-solution.yml
+#
+# index_var is 0-indexed, so we add 1. ansible_loop.length needs "extended: true".
+- name: acme-app directories
+  hosts: app
+  gather_facts: false
+  tasks:
+    - name: Create the directories
+      ansible.builtin.file:
+        path: "/srv/acme/{{ item }}"
+        state: directory
+        mode: "0755"
+      loop: [logs, data, tmp]
+
+    - name: Count them
+      ansible.builtin.debug:
+        msg: "{{ item }}: {{ idx + 1 }} of {{ ansible_loop.length }}"
+      loop: [logs, data, tmp]
+      loop_control:
+        index_var: idx
+        extended: true

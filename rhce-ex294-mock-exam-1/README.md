@@ -203,9 +203,9 @@ $ head group_vars/prod.yml host_vars/node02.yml
 The play runs on prod, both nodes. copy writes the file. The content takes app port from the variables. notify queues the handler, but only if the file changed.
 
 ```
-handlers:
-  - name: Restart acme-app
-    ansible.builtin.shell: echo restarted >> /tmp/acme-app-restarts.log
+  handlers:
+    - name: Restart acme-app
+      ansible.builtin.shell: echo restarted >> /tmp/acme-app-restarts.log
 ```
 
 The lab has no real service. So our restart handler writes one line to a log.

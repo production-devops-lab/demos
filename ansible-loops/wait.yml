@@ -1,0 +1,13 @@
+- name: Start acme-app and wait for it
+  hosts: app
+  gather_facts: false
+  tasks:
+    - name: Start acme-app (ready after about 7 seconds)
+      ansible.builtin.shell: (sleep 7; touch /tmp/acme-ready) >/dev/null 2>&1 &
+    - name: Wait until acme-app is ready
+      ansible.builtin.command: test -f /tmp/acme-ready
+      register: ready
+      until: ready.rc == 0
+      retries: 5
+      delay: 3
+      changed_when: false

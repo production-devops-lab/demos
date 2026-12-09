@@ -90,17 +90,17 @@ spec:
 A Deployment api, in namespace acme. Three replicas, label app equals api.
 
 ```
-template:
-  metadata: {labels: {app: api}}
-  spec:
-    containers:
-      - name: api
-        image: busybox:1.36
-        command: ["sh", "-c", "touch /tmp/ready; httpd -f -p 8080 -h /tmp"]
-        ports: [{name: http, containerPort: 8080}]
-        readinessProbe:
-          exec: {command: ["cat", "/tmp/ready"]}
-          periodSeconds: 2
+  template:
+    metadata: {labels: {app: api}}
+    spec:
+      containers:
+        - name: api
+          image: busybox:1.36
+          command: ["sh", "-c", "touch /tmp/ready; httpd -f -p 8080 -h /tmp"]
+          ports: [{name: http, containerPort: 8080}]
+          readinessProbe:
+            exec: {command: ["cat", "/tmp/ready"]}
+            periodSeconds: 2
 ```
 
 Each Pod gets the label, and one busybox container. The command first creates an empty file, slash tmp slash ready. Then a web server on port eighty eighty, in the foreground. That port is named http. The probe reads that file every two seconds. Delete it, and the Pod is not ready.

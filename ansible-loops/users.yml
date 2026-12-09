@@ -1,0 +1,14 @@
+- name: acme-app users
+  hosts: app
+  tasks:
+    - name: Create the users
+      ansible.builtin.user:
+        name: "{{ item.name }}"
+        groups: "{{ item.groups }}"
+        append: true
+      loop:
+        - { name: alice, groups: adm }
+        - { name: bob, groups: users }
+        - { name: carol, groups: adm }
+      loop_control:
+        label: "{{ item.name }}"

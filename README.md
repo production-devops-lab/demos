@@ -14,11 +14,12 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | The Safe Loop, and Where Next (AI for Ops: the Safe Basics) | [`ai-zero-where-next/`](ai-zero-where-next/) |
 | [Ansible Ad Hoc Commands: command, shell, raw and One-Line Changes](https://youtu.be/rX_C5KA-WQM) | [`ansible-ad-hoc-commands/`](ansible-ad-hoc-commands/) |
 | [Preview Every Ansible Change Before It Happens: --check and --diff](https://youtu.be/bOFDCkKRoWc) | [`ansible-check-diff/`](ansible-check-diff/) |
-| Ansible Conditionals: when, failed_when and changed_when | [`ansible-conditionals/`](ansible-conditionals/) |
+| [Ansible Conditionals: when, failed_when and changed_when](https://youtu.be/5c29YK8r1B0) | [`ansible-conditionals/`](ansible-conditionals/) |
 | [Which ansible.cfg Is Ansible Really Using? Control Node Setup](https://youtu.be/I7rtw3gkGJo) | [`ansible-control-node-config/`](ansible-control-node-config/) |
 | [Ansible Facts: setup, ansible_facts, Custom Facts, Fact Cache and Magic Variables](https://youtu.be/J0207sLmDo0) | [`ansible-facts/`](ansible-facts/) |
 | [Ansible Handlers: Restart Only When Something Changed (notify, flush, listen)](https://youtu.be/9cPjV6htswg) | [`ansible-handlers/`](ansible-handlers/) |
 | [Ansible Inventories: Groups, Ranges and Patterns That Hit the Right Hosts](https://youtu.be/dbTDGsLU14E) | [`ansible-inventories/`](ansible-inventories/) |
+| Ansible Loops: loop, loop_control and until | [`ansible-loops/`](ansible-loops/) |
 | [ansible-doc: Find Any Ansible Module and Read Its Docs Offline](https://youtu.be/OrIu5SMOjUM) | [`ansible-modules-and-docs/`](ansible-modules-and-docs/) |
 | [Ansible Modules: Ready-Made Tasks, file and copy (No Experience Needed)](https://youtu.be/UluSlQqApNg) | [`ansible-modules-ready-made/`](ansible-modules-ready-made/) |
 | [Ansible register and Jinja2 Filters: Catch a Task's Result, Then Shape It](https://youtu.be/ppBjWKICqtM) | [`ansible-register-and-filters/`](ansible-register-and-filters/) |
@@ -51,11 +52,11 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | [What Happens When You Create a Pod: The Full Journey](https://youtu.be/Oe54tngxiyk) | [`create-a-pod-deep-dive/`](create-a-pod-deep-dive/) |
 | [Kubernetes Deployments: Delete Your Pods and Watch Them Come Back (No Experience Needed)](https://youtu.be/IQ2pr3L07nI) | [`deployments-keep-your-app-running/`](deployments-keep-your-app-running/) |
 | [What a DevOps or SRE Engineer Does All Day (DevOps from Zero, No Experience Needed)](https://youtu.be/sFWueWjE9UA) | [`devops-sre-engineer-day/`](devops-sre-engineer-day/) |
-| DevOps vs SRE: What's Really the Difference (Real Examples) | [`devops-vs-sre/`](devops-vs-sre/) |
+| [DevOps vs SRE: What's Really the Difference (Real Examples)](https://youtu.be/jRGNceruzsQ) | [`devops-vs-sre/`](devops-vs-sre/) |
 | [Your DevOps Learning Map: Where to Go Next (DevOps from Zero, No Experience Needed)](https://youtu.be/Mce83mdFlW8) | [`devops-zero-learning-map/`](devops-zero-learning-map/) |
 | [Names for People: DNS (How the Internet Works, No Experience Needed)](https://youtu.be/KeoFofXZaJ0) | [`dns-simply/`](dns-simply/) |
 | [Ethernet Frames and MAC Addresses, Field by Field (EtherType, MTU, tcpdump -e)](https://youtu.be/QkC51XTzi4U) | [`ethernet-frames-and-mac/`](ethernet-frames-and-mac/) |
-| Exit Codes: Did It Work? (Shell Scripting from Zero) | [`exit-codes-did-it-work/`](exit-codes-did-it-work/) |
+| [Exit Codes: Did It Work? (Shell Scripting from Zero)](https://youtu.be/beay_lSeucw) | [`exit-codes-did-it-work/`](exit-codes-did-it-work/) |
 | [Expired, Wrong Name, Untrusted: What to Check (HTTPS and Certificates, No Experience Needed)](https://youtu.be/_kyG35sqFlw) | [`expired-wrong-name-untrusted/`](expired-wrong-name-untrusted/) |
 | [The find -o Bug Almost Everyone Writes (and the One-Character Fix)](https://youtu.be/CeFtExfmAZM) | [`find-or-precedence/`](find-or-precedence/) |
 | [Your First Script and the Shebang (Shell Scripting from Zero)](https://youtu.be/yZtIlyYiwlI) | [`first-script-and-shebang/`](first-script-and-shebang/) |
@@ -69,6 +70,7 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | [How Ansible Works, Drawn: Control Node, SSH and Modules (No Experience Needed)](https://youtu.be/0dZMvQpGprg) | [`how-ansible-works-drawn/`](how-ansible-works-drawn/) |
 | [How the Internet Is Layered: Encapsulation on a Real Packet (Linux Lab, tcpdump)](https://youtu.be/RuLUmcPWsA0) | [`how-the-internet-is-layered/`](how-the-internet-is-layered/) |
 | [How the Shell Reads Your Command: Builtins, PATH, Aliases and History](https://youtu.be/h1M-xueelQE) | [`how-the-shell-reads-a-command/`](how-the-shell-reads-a-command/) |
+| How to Become an SRE: The Skills That Actually Matter | [`how-to-become-an-sre/`](how-to-become-an-sre/) |
 | [HSTS Explained: Why You Can't Click "Proceed Anyway"](https://youtu.be/3qI4BNjC8Y8) | [`hsts-explained/`](hsts-explained/) |
 | [HTTP and HTTPS: a Postcard and a Sealed Letter (HTTPS and Certificates, No Experience Needed)](https://youtu.be/4L2QylvxcJE) | [`http-and-https-postcard-letter/`](http-and-https-postcard-letter/) |
 | [Where Next: What You Can Do Now (HTTPS and Certificates, No Experience Needed)](https://youtu.be/XaLhSf_tQ2Y) | [`https-zero-where-next/`](https-zero-where-next/) |
@@ -130,11 +132,11 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | [Kubernetes Services in Depth: ClusterIP, NodePort, LoadBalancer, ExternalName](https://youtu.be/Yyi09M6G84o) | [`services-in-depth/`](services-in-depth/) |
 | [Kubernetes Services: One Stable Address for Changing Pods (No Experience Needed)](https://youtu.be/Ix-JkOakdTw) | [`services-one-stable-address/`](services-one-stable-address/) |
 | [Decisions: if (Shell Scripting from Zero)](https://youtu.be/zInNVCPuvpw) | [`shell-decisions-if/`](shell-decisions-if/) |
-| Repeating: for (Shell Scripting from Zero) | [`shell-repeating-for/`](shell-repeating-for/) |
+| [Repeating: for (Shell Scripting from Zero)](https://youtu.be/5nES5qqDgQU) | [`shell-repeating-for/`](shell-repeating-for/) |
 | [Shell Variables, the Environment and Getting Help: export, .bashrc and man](https://youtu.be/ogYkJs7TGgg) | [`shell-variables-environment-help/`](shell-variables-environment-help/) |
 | [Variables: Names for Values (Shell Scripting from Zero)](https://youtu.be/IsPgAy9YcRs) | [`shell-variables-names-for-values/`](shell-variables-names-for-values/) |
-| Where Next: After Your First Scripts (Shell Scripting from Zero) | [`shell-zero-where-next/`](shell-zero-where-next/) |
-| A Small Real Script, Line by Line (Shell Scripting from Zero) | [`small-real-script-line-by-line/`](small-real-script-line-by-line/) |
+| [Where Next: After Your First Scripts (Shell Scripting from Zero)](https://youtu.be/oSkN0usQL1I) | [`shell-zero-where-next/`](shell-zero-where-next/) |
+| [A Small Real Script, Line by Line (Shell Scripting from Zero)](https://youtu.be/_ntV1f52mYA) | [`small-real-script-line-by-line/`](small-real-script-line-by-line/) |
 | [Special IP Addresses and IPv6 Notation (Private, Loopback, Link-Local, Multicast, Anycast)](https://youtu.be/7XofcM7P3dY) | [`special-addresses-and-ipv6/`](special-addresses-and-ipv6/) |
 | [How a Switch Learns: Linux Bridge, MAC Table and Flooding, Proven in a Capture](https://youtu.be/4u0tc2HaUNY) | [`switches-and-bridges/`](switches-and-bridges/) |
 | TCP Three-Way Handshake and Close, Packet by Packet (SYN, ISN, FIN, Half-Close) | [`tcp-handshake-and-close/`](tcp-handshake-and-close/) |

@@ -2,7 +2,7 @@
 
 ![Ansible Conditionals: when, failed_when and changed_when](img/thumbnail.jpg)
 
-**Video:** coming soon on the [channel](https://www.youtube.com/@production-devops).
+**Video:** https://youtu.be/5c29YK8r1B0
 
 Ansible conditionals, step by step: a read-only check that says "changed" on one node and "failed" on the other, fixed with three keywords. when runs a task only where a variable, a fact or a registered result says so: several conditions as a list (all must be true), "or" in one line, "is defined" and the bool filter. changed_when stops a read-only command from reporting a change; failed_when decides what a real failure is (grep: 1 means "not found", 2 means an error), and we prove it still catches a missing file. Plus the exam tips: no curly braces in when, and always "| bool" on a yes/no string. Challenge and solution in the demos repo.
 
@@ -88,10 +88,10 @@ when is checked once per host. Where the condition is true, the task runs. Where
 A play on all prod hosts. It gathers facts, which we need in task two. This task writes a cache file for acme app. when takes a list. Every item must be true: the variable acme cache must exist, and must be true. is defined is a test. It avoids an error on hosts that do not have the variable at all. And the bool filter turns the text yes into a real true.
 
 ```
-- name: RHEL family only
-  ansible.builtin.debug:
-    msg: "here dnf would install acme-cache"
-  when: ansible_facts['os_family'] == "RedHat"
+    - name: RHEL family only
+      ansible.builtin.debug:
+        msg: "here dnf would install acme-cache"
+      when: ansible_facts['os_family'] == "RedHat"
 ```
 
 The second task only prints a message, so we can see where it runs. The condition reads a fact: the OS family must be Red Hat. No curly braces: when is already a Jinja expression.
@@ -158,9 +158,9 @@ grep dash q prints nothing. It answers with its exit code. Zero: found. One: not
 The same play as before, on prod, without facts. The same grep. register keeps its result, with the exit code in rc. changed when false: a check only reads. It never reports changed. failed when: only an exit code above one is a failure. One means not found, and that is fine.
 
 ```
-- name: Add the port line where it is missing
-  ansible.builtin.shell: echo 'port=8080' >> /etc/acme-app.conf
-  when: port_line.rc == 1
+    - name: Add the port line where it is missing
+      ansible.builtin.shell: echo 'port=8080' >> /etc/acme-app.conf
+      when: port_line.rc == 1
 ```
 
 This shell command appends a line. On its own, every run would add it again. So when guards it: it runs only where the check said not found.

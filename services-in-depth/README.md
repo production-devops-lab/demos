@@ -95,17 +95,17 @@ spec:
 A Deployment web, in namespace shop. Three replicas, selected by app equals web. Our Services use the same label.
 
 ```
-template:
-  metadata:
-    labels: {app: web}
-  spec:
-    containers:
-      - name: web
-        image: busybox:1.36
-        command: ["sh", "-c", "hostname > /tmp/index.html; httpd -p 9090 -h /tmp; httpd -f -p 8080 -h /tmp"]
-        ports:
-          - {name: http, containerPort: 8080}
-          - {name: admin, containerPort: 9090}
+  template:
+    metadata:
+      labels: {app: web}
+    spec:
+      containers:
+        - name: web
+          image: busybox:1.36
+          command: ["sh", "-c", "hostname > /tmp/index.html; httpd -p 9090 -h /tmp; httpd -f -p 8080 -h /tmp"]
+          ports:
+            - {name: http, containerPort: 8080}
+            - {name: admin, containerPort: 9090}
 ```
 
 Every Pod gets that label. One busybox container. Its command starts two tiny web servers. Dissected next. Port eighty eighty is named http. Ninety ninety is named admin.
@@ -224,13 +224,13 @@ spec:
 Service web, in shop. Type ClusterIP, the default: a virtual address, inside the cluster only. It selects ready Pods labelled app web.
 
 ```
-ports:
-  - name: http
-    port: 80
-    targetPort: http
-  - name: admin
-    port: 9090
-    targetPort: admin
+  ports:
+    - name: http
+      port: 80
+      targetPort: http
+    - name: admin
+      port: 9090
+      targetPort: admin
 ```
 
 With two or more ports, each one needs a name. Port eighty: where the Service listens. Target port http: the container port with that name. The Pod's number can change. The same for admin.

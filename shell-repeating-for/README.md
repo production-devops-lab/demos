@@ -2,7 +2,7 @@
 
 ![Repeating: for (Shell Scripting from Zero)](img/thumbnail.jpg)
 
-**Video:** coming soon on the [channel](https://www.youtube.com/@production-devops).
+**Video:** https://youtu.be/5nES5qqDgQU
 
 Counting the info, warning and error lines of a log means the same command three times, with one word changed. In this lesson of Shell Scripting from Zero we let the script repeat it: grep -c counts the lines that contain a word, and a for loop does the work once for each item on a list. First by hand, one piece at a time, then in our acme-app script, explained line by line and run on two logs. Every new word is explained on screen and every command runs for real. The challenge and its solution are in the demos repo.
 
