@@ -19,7 +19,7 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | [Ansible Facts: setup, ansible_facts, Custom Facts, Fact Cache and Magic Variables](https://youtu.be/J0207sLmDo0) | [`ansible-facts/`](ansible-facts/) |
 | [Ansible Handlers: Restart Only When Something Changed (notify, flush, listen)](https://youtu.be/9cPjV6htswg) | [`ansible-handlers/`](ansible-handlers/) |
 | [Ansible Inventories: Groups, Ranges and Patterns That Hit the Right Hosts](https://youtu.be/dbTDGsLU14E) | [`ansible-inventories/`](ansible-inventories/) |
-| Ansible Loops: loop, loop_control and until | [`ansible-loops/`](ansible-loops/) |
+| [Ansible Loops: loop, loop_control and until](https://youtu.be/lOttBNR8byk) | [`ansible-loops/`](ansible-loops/) |
 | [ansible-doc: Find Any Ansible Module and Read Its Docs Offline](https://youtu.be/OrIu5SMOjUM) | [`ansible-modules-and-docs/`](ansible-modules-and-docs/) |
 | [Ansible Modules: Ready-Made Tasks, file and copy (No Experience Needed)](https://youtu.be/UluSlQqApNg) | [`ansible-modules-ready-made/`](ansible-modules-ready-made/) |
 | [Ansible register and Jinja2 Filters: Catch a Task's Result, Then Shape It](https://youtu.be/ppBjWKICqtM) | [`ansible-register-and-filters/`](ansible-register-and-filters/) |
@@ -70,7 +70,7 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | [How Ansible Works, Drawn: Control Node, SSH and Modules (No Experience Needed)](https://youtu.be/0dZMvQpGprg) | [`how-ansible-works-drawn/`](how-ansible-works-drawn/) |
 | [How the Internet Is Layered: Encapsulation on a Real Packet (Linux Lab, tcpdump)](https://youtu.be/RuLUmcPWsA0) | [`how-the-internet-is-layered/`](how-the-internet-is-layered/) |
 | [How the Shell Reads Your Command: Builtins, PATH, Aliases and History](https://youtu.be/h1M-xueelQE) | [`how-the-shell-reads-a-command/`](how-the-shell-reads-a-command/) |
-| How to Become an SRE: The Skills That Actually Matter | [`how-to-become-an-sre/`](how-to-become-an-sre/) |
+| [How to Become an SRE: The Skills That Actually Matter](https://youtu.be/-MBG5LxuDsY) | [`how-to-become-an-sre/`](how-to-become-an-sre/) |
 | [HSTS Explained: Why You Can't Click "Proceed Anyway"](https://youtu.be/3qI4BNjC8Y8) | [`hsts-explained/`](hsts-explained/) |
 | [HTTP and HTTPS: a Postcard and a Sealed Letter (HTTPS and Certificates, No Experience Needed)](https://youtu.be/4L2QylvxcJE) | [`http-and-https-postcard-letter/`](http-and-https-postcard-letter/) |
 | [Where Next: What You Can Do Now (HTTPS and Certificates, No Experience Needed)](https://youtu.be/XaLhSf_tQ2Y) | [`https-zero-where-next/`](https-zero-where-next/) |

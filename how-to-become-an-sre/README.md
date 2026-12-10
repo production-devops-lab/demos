@@ -2,7 +2,7 @@
 
 ![How to Become an SRE: The Skills That Actually Matter](img/thumbnail.jpg)
 
-**Video:** coming soon on the [channel](https://www.youtube.com/@production-devops).
+**Video:** https://youtu.be/-MBG5LxuDsY
 
 How to become an SRE (Site Reliability Engineer), without the buzzwords: the three layers of skills that actually matter, in the order to learn them. The foundation (Linux, networking, one scripting language), the platform (containers, Kubernetes, automation, CI/CD), and what makes the job SRE: measuring reliability, observing, responding to incidents and removing toil. On screen, the core SRE move in one line: awk turns a fictional acme-app access log into a reliability number (99.62%). Then three portfolio projects that prove the skills, what SRE interviews really test, and the usual paths into the role.
 

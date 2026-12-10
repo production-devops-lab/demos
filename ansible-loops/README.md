@@ -2,7 +2,7 @@
 
 ![Ansible Loops: loop, loop_control and until](img/thumbnail.jpg)
 
-**Video:** coming soon on the [channel](https://www.youtube.com/@production-devops).
+**Video:** https://youtu.be/lOttBNR8byk
 
 Ansible loops, shown on a live lab: a task that fails twice and still succeeds, because it waits with until, retries and delay for acme-app to be ready. Then loop over a list of dictionaries to create three users (item.name, item.groups), loop_control with label for a short readable output, and register with a loop: one entry per item in results, read back with item.item and a when that is checked per item. Exam tips: a module that takes a list beats a loop, quotes around "{{ list }}", and dict2items for a dictionary. Challenge and solution in the demos repo.
 
