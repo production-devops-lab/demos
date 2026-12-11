@@ -1,0 +1,29 @@
+# Ansible Error Handling, challenge. An original practice task, not a real exam question.
+#
+# Task: on node01, try to install the package "acme-does-not-exist". If it fails, write
+# "install failed: <task name>" to /tmp/install-note.txt. In every case, print "install attempt done".
+# The play must end with failed=0.
+#
+#   ansible-playbook challenge-solution.yml
+#   ssh node01 cat /tmp/install-note.txt
+#
+# ansible.builtin.package uses the node's own package manager (dnf on RHEL, apt on Ubuntu).
+- name: Install with a safety net
+  hosts: app
+  tasks:
+    - name: Install, or leave a note
+      block:
+        - name: Install the package
+          ansible.builtin.package:
+            name: acme-does-not-exist
+            state: present
+      rescue:
+        - name: Leave a note
+          ansible.builtin.copy:
+            dest: /tmp/install-note.txt
+            content: "install failed: {{ ansible_failed_task.name }}\n"
+            mode: "0644"
+      always:
+        - name: Done
+          ansible.builtin.debug:
+            msg: "install attempt done"

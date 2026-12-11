@@ -1,0 +1,36 @@
+- name: Deploy the acme-app config
+  hosts: app
+  gather_facts: false
+  vars:
+    new_port: "8080"
+  tasks:
+    - name: Deploy, check, roll back if needed
+      block:
+        - name: Back up the current config
+          ansible.builtin.copy:
+            src: /etc/acme-app.conf
+            dest: /etc/acme-app.conf.bak
+            remote_src: true
+        - name: Write the new config
+          ansible.builtin.copy:
+            dest: /etc/acme-app.conf
+            content: "port={{ new_port }}\n"
+        - name: Check the new config
+          ansible.builtin.command: grep -Eq '^port=[0-9]+$' /etc/acme-app.conf
+          changed_when: false
+      rescue:
+        - name: Put the old config back
+          ansible.builtin.copy:
+            src: /etc/acme-app.conf.bak
+            dest: /etc/acme-app.conf
+            remote_src: true
+        - name: Say what failed
+          ansible.builtin.debug:
+            msg: "Rolled back: {{ ansible_failed_task.name }} failed"
+      always:
+        - name: Record the attempt
+          ansible.builtin.lineinfile:
+            path: /srv/acme-deploy.log
+            line: "deploy port={{ new_port }}"
+            create: true
+            mode: "0644"
