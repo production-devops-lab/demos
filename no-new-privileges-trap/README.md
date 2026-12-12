@@ -2,7 +2,7 @@
 
 ![The no-new-privileges Trap: When Hardening Breaks Your Agent](img/thumbnail.jpg)
 
-**Video:** coming soon on the [channel](https://www.youtube.com/@production-devops).
+**Video:** https://youtu.be/VyoBuzPLo2o
 
 You add one hardening flag, no-new-privileges, and a log agent that worked yesterday gets Permission denied. Nothing in its config changed. We reproduce it with an image whose program carries a file capability, read that capability with getcap, and draw what the kernel does when the program starts: with no-new-privileges a file capability is a gain, and gains are refused. Then the trap inside the trap (testing from root says everything is fine), and the fix that keeps the flag on: give the capability from the engine, to a program without file capabilities. Rootless Podman, real outputs. The lab, the challenge and its solution are in the demos repo.
 

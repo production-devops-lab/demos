@@ -16,7 +16,7 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | [Preview Every Ansible Change Before It Happens: --check and --diff](https://youtu.be/bOFDCkKRoWc) | [`ansible-check-diff/`](ansible-check-diff/) |
 | [Ansible Conditionals: when, failed_when and changed_when](https://youtu.be/5c29YK8r1B0) | [`ansible-conditionals/`](ansible-conditionals/) |
 | [Which ansible.cfg Is Ansible Really Using? Control Node Setup](https://youtu.be/I7rtw3gkGJo) | [`ansible-control-node-config/`](ansible-control-node-config/) |
-| Ansible Error Handling: block, rescue and always | [`ansible-error-handling/`](ansible-error-handling/) |
+| [Ansible Error Handling: block, rescue and always](https://youtu.be/pPf6H5rfnZE) | [`ansible-error-handling/`](ansible-error-handling/) |
 | [Ansible Facts: setup, ansible_facts, Custom Facts, Fact Cache and Magic Variables](https://youtu.be/J0207sLmDo0) | [`ansible-facts/`](ansible-facts/) |
 | [Ansible Handlers: Restart Only When Something Changed (notify, flush, listen)](https://youtu.be/9cPjV6htswg) | [`ansible-handlers/`](ansible-handlers/) |
 | [Ansible Inventories: Groups, Ranges and Patterns That Hit the Right Hosts](https://youtu.be/dbTDGsLU14E) | [`ansible-inventories/`](ansible-inventories/) |
@@ -38,8 +38,9 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | [Bash trap: Clean Up Temp Files and Locks, Even When Your Script Fails](https://youtu.be/GlXI4k3eUhM) | [`bash-trap-cleanup/`](bash-trap-cleanup/) |
 | Branches, Drawn (Git from Zero, No Experience Needed) | [`branches-drawn/`](branches-drawn/) |
 | [Build Your RHCE Practice Lab, Step by Step (Control Node + Two Managed Nodes)](https://youtu.be/kgIILpgiMD0) | [`build-your-rhce-practice-lab/`](build-your-rhce-practice-lab/) |
-| Linux Capabilities, Simply: Read Every Log Without Being Root | [`capabilities-read-logs-without-root/`](capabilities-read-logs-without-root/) |
+| [Linux Capabilities, Simply: Read Every Log Without Being Root](https://youtu.be/KbaA23p8TdY) | [`capabilities-read-logs-without-root/`](capabilities-read-logs-without-root/) |
 | Choosing What to Save: git add (Git from Zero, No Experience Needed) | [`choosing-what-to-save-git-add/`](choosing-what-to-save-git-add/) |
+| [The CKAD Exam Explained (Kubernetes v1.37), Plus a Lab You Can Build Today](https://youtu.be/I6fPl-tnUq8) | [`ckad-exam-and-lab/`](ckad-exam-and-lab/) |
 | [Clients and Servers: Who Asks, Who Answers (How the Internet Works, No Experience Needed)](https://youtu.be/8gHCM1211hs) | [`clients-and-servers/`](clients-and-servers/) |
 | [Kubernetes Cluster DNS: CoreDNS, Search Domains and the ndots Trap](https://youtu.be/MpY4h2UqGC0) | [`cluster-dns/`](cluster-dns/) |
 | [CN Is Dead, SAN Rules: Why Your Browser Rejects a "Valid" Certificate](https://youtu.be/4VyL2i0PN-w) | [`cn-vs-san/`](cn-vs-san/) |
@@ -56,6 +57,7 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | [DevOps vs SRE: What's Really the Difference (Real Examples)](https://youtu.be/jRGNceruzsQ) | [`devops-vs-sre/`](devops-vs-sre/) |
 | [Your DevOps Learning Map: Where to Go Next (DevOps from Zero, No Experience Needed)](https://youtu.be/Mce83mdFlW8) | [`devops-zero-learning-map/`](devops-zero-learning-map/) |
 | [Names for People: DNS (How the Internet Works, No Experience Needed)](https://youtu.be/KeoFofXZaJ0) | [`dns-simply/`](dns-simply/) |
+| [Environment Variables Are Not Secret (podman inspect Shows Them)](https://youtu.be/GsZhH_HXX4w) | [`environment-variables-are-not-secret/`](environment-variables-are-not-secret/) |
 | [Ethernet Frames and MAC Addresses, Field by Field (EtherType, MTU, tcpdump -e)](https://youtu.be/QkC51XTzi4U) | [`ethernet-frames-and-mac/`](ethernet-frames-and-mac/) |
 | [Exit Codes: Did It Work? (Shell Scripting from Zero)](https://youtu.be/beay_lSeucw) | [`exit-codes-did-it-work/`](exit-codes-did-it-work/) |
 | [Expired, Wrong Name, Untrusted: What to Check (HTTPS and Certificates, No Experience Needed)](https://youtu.be/_kyG35sqFlw) | [`expired-wrong-name-untrusted/`](expired-wrong-name-untrusted/) |
@@ -88,7 +90,7 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | [Stop Scrolling kubectl Output: custom-columns, jsonpath and --sort-by](https://youtu.be/lHxPHbiN8dc) | [`kubectl-output-anatomy/`](kubectl-output-anatomy/) |
 | [Liveness vs Readiness vs Startup Probes: Stop Killing Healthy Pods](https://youtu.be/IBvgdNBOyB8) | [`kubernetes-probes/`](kubernetes-probes/) |
 | [Putting It Together: Your First Terminal Mission (No Experience Needed)](https://youtu.be/Jei3xD7To7Y) | [`linux-zero-putting-it-together/`](linux-zero-putting-it-together/) |
-| Why Is My Log Agent Running as Root? (Production Case Files) | [`log-agent-running-as-root/`](log-agent-running-as-root/) |
+| [Why Is My Log Agent Running as Root? (Production Case Files)](https://youtu.be/uPmaxiSCCXE) | [`log-agent-running-as-root/`](log-agent-running-as-root/) |
 | [A Log Health Check Script Your Monitoring Can Trust (Exit Codes 0, 1, 2)](https://youtu.be/dDuTM5zzXaY) | [`log-health-check/`](log-health-check/) |
 | Logs and Errors: Let It Explain, You Decide (AI for Ops: the Safe Basics) | [`logs-and-errors-you-decide/`](logs-and-errors-you-decide/) |
 | [Is Production Healthy? Logs, Metrics and Alerts (DevOps from Zero, No Experience Needed)](https://youtu.be/nCQOsEF2hcc) | [`logs-metrics-alerts/`](logs-metrics-alerts/) |
@@ -98,7 +100,7 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | [Ansible Plays, become and serial: One Playbook, Many Groups, Rolling Batches](https://youtu.be/NYSKGVOSk7Y) | [`multiple-plays-and-become/`](multiple-plays-and-become/) |
 | [Is It the Network, TLS or the App? 3 Commands That Tell You](https://youtu.be/mdFgxKXBI8g) | [`network-tls-or-app/`](network-tls-or-app/) |
 | Never Paste Secrets: What Not to Share with AI (AI for Ops: the Safe Basics) | [`never-paste-secrets/`](never-paste-secrets/) |
-| The no-new-privileges Trap: When Hardening Breaks Your Agent | [`no-new-privileges-trap/`](no-new-privileges-trap/) |
+| [The no-new-privileges Trap: When Hardening Breaks Your Agent](https://youtu.be/VyoBuzPLo2o) | [`no-new-privileges-trap/`](no-new-privileges-trap/) |
 | [Packets: Data in Small Envelopes (How the Internet Works, No Experience Needed)](https://youtu.be/z8RxtUQc_1Y) | [`packets-simply/`](packets-simply/) |
 | [Linux Permissions and Ownership: rwx, chmod, chown, umask, setuid, setgid and sticky](https://youtu.be/HKb_dzHXP_I) | [`permissions-and-ownership/`](permissions-and-ownership/) |
 | [Your Logs Vanish After Reboot? Make journald Persistent (the Right Way)](https://youtu.be/_TfFevUPuqE) | [`persistent-journald/`](persistent-journald/) |
@@ -144,6 +146,7 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | Test Before You Trust: Run It Somewhere Safe (AI for Ops: the Safe Basics) | [`test-before-you-trust/`](test-before-you-trust/) |
 | [Editing Files in Linux: vim Essentials, nano and Config Files](https://youtu.be/gkKHpBAjBOg) | [`text-files-and-editors/`](text-files-and-editors/) |
 | [The Linux Filesystem Tree: /etc, /var, /proc, Paths and ls -l Explained](https://youtu.be/or3EGe7yHjk) | [`the-filesystem-tree/`](the-filesystem-tree/) |
+| The Setting That Was Silently Ignored: Fluent Bit's Tail DB | [`the-setting-silently-ignored/`](the-setting-silently-ignored/) |
 | [The TLS 1.3 Handshake, Step by Step](https://youtu.be/APC7KBXIiVc) | [`tls13-handshake-step-by-step/`](tls13-handshake-step-by-step/) |
 | [Try It: ping (How the Internet Works, No Experience Needed)](https://youtu.be/E2OFBxcqpBA) | [`try-it-ping/`](try-it-ping/) |
 | [Saving Every Version: Version Control in One Picture (DevOps from Zero, No Experience Needed)](https://youtu.be/ofcOzjv-UW0) | [`version-control-in-one-picture/`](version-control-in-one-picture/) |

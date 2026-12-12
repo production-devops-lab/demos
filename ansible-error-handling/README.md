@@ -2,7 +2,7 @@
 
 ![Ansible Error Handling: block, rescue and always](img/thumbnail.jpg)
 
-**Video:** coming soon on the [channel](https://www.youtube.com/@production-devops).
+**Video:** https://youtu.be/pPf6H5rfnZE
 
 Ansible error handling, step by step: a config deploy that fails its own check, and still ends green, because rescue put the old config back. block groups the tasks, rescue runs only when one of them fails, always runs every time. We read ansible_failed_task in rescue, see what rescued=1 means in the play recap (failed=0: the host is not counted as failed), run the same play with a good value, and compare rescue with ignore_errors. Exam tips included. Challenge and solution in the demos repo.
 
@@ -59,22 +59,6 @@ The check failed. Then Ansible put the old config back, logged the attempt, and 
 Today: block, to group tasks that belong together. Rescue: it runs only when a task in the block fails. And always: it runs every time, failed or not.
 
 You will need lessons eighteen and nineteen: conditionals and loops. And the lab: node zero one, in group app.
-
-**How block, rescue and always run**
-
-```mermaid
-%%{init: {"flowchart": {"wrappingWidth": 400}}}%%
-flowchart LR
-  B["<b>block</b><br/>tasks in order"] -- "a task fails" --> R["<b>rescue</b><br/>repair"]
-  B -- "all ok" --> A["<b>always</b><br/>every time"]
-  R --> A
-  classDef s fill:#0d2a4a,stroke:#58a6ff,color:#ffffff
-  classDef r fill:#6e2a2a,stroke:#f85149,color:#ffffff
-  classDef v fill:#1f6f43,stroke:#3fb950,color:#ffffff
-  class B s
-  class R r
-  class A v
-```
 
 The block runs its tasks in order. If one fails, the rest of the block is skipped, and rescue runs. Then always runs, in both cases.
 

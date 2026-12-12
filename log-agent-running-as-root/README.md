@@ -2,7 +2,7 @@
 
 ![Why Is My Log Agent Running as Root? (Production Case Files)](img/thumbnail.jpg)
 
-**Video:** coming soon on the [channel](https://www.youtube.com/@production-devops).
+**Video:** https://youtu.be/uPmaxiSCCXE
 
 Your log agent ships every line and nobody complains, but it runs as root with eleven capabilities it never uses. In this first Production Case File we start Fluent Bit in a container the way the example says, then ask three questions with podman top: which user, which capabilities, which seccomp filter. We find where each default comes from (the image, the engine, your own command), then take root away with one flag and watch the agent go blind: the problem the next lesson solves. Rootless Podman, a fictional app, real outputs. The lab, the challenge and its solution are in the demos repo.
 

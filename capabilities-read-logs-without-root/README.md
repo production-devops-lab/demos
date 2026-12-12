@@ -2,7 +2,7 @@
 
 ![Linux Capabilities, Simply: Read Every Log Without Being Root](img/thumbnail.jpg)
 
-**Video:** coming soon on the [channel](https://www.youtube.com/@production-devops).
+**Video:** https://youtu.be/KbaA23p8TdY
 
 A log agent that is not root hits Permission denied on /var/log, so people give it root back. There is a smaller key. We read the folder's permission bits, see why root walks through them, and compare the two capabilities that open the lock: CAP_DAC_OVERRIDE reads and writes anything, CAP_DAC_READ_SEARCH only reads and lists. Then we drop every capability, add back the one we need, prove that reading works and writing does not, and run Fluent Bit as user 1000 with one single capability. Rootless Podman, real outputs. The lab, the challenge and its solution are in the demos repo.
 
