@@ -2,7 +2,7 @@
 
 ![The Setting That Was Silently Ignored: Fluent Bit's Tail DB](img/thumbnail.jpg)
 
-**Video:** coming soon on the [channel](https://www.youtube.com/@production-devops).
+**Video:** https://youtu.be/rmfeSZlRXqs
 
 After every restart of the log agent, every log line arrived twice, and the config already had the line meant to stop it. We reproduce it with Fluent Bit: the tail position database, DB, written in the service section instead of the input. No error, and no warning about it. We count the duplicates after a restart, read the agent's warnings, prove the setting never did anything (its file was never created), move it into the tail input, and prove the fix the same way: the count holds, and the database file appears with SQLite's -shm and -wal files. The rule for every config change: prove the setting has an effect. Rootless Podman, real outputs. The lab, the challenge and its solution are in the demos repo.
 

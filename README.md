@@ -7,7 +7,7 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | Video | Folder |
 |---|---|
 | [A Kubernetes Cluster, Drawn: Nodes, Control Plane and Desired State](https://youtu.be/_y6uve9tst0) | [`a-cluster-drawn/`](a-cluster-drawn/) |
-| A Green Container Is Not Proof: Verify Every Change End to End | [`a-green-container-is-not-proof/`](a-green-container-is-not-proof/) |
+| [A Green Container Is Not Proof: Verify Every Change End to End](https://youtu.be/EKXu2ETD9Mw) | [`a-green-container-is-not-proof/`](a-green-container-is-not-proof/) |
 | [An AI Wrote My Bash Script. Review It Before You Run It](https://youtu.be/rzynBynomqw) | [`ai-bash-review/`](ai-bash-review/) |
 | [The AI Blamed HSTS. The Real Bug Was http:// on a TLS Port](https://youtu.be/tEtOMVB1q9Y) | [`ai-blamed-hsts/`](ai-blamed-hsts/) |
 | [I Asked an AI for an Ansible Playbook. 6 Bugs a Senior Engineer Would Catch](https://youtu.be/lwxMEYYR5uk) | [`ai-playbook-review/`](ai-playbook-review/) |
@@ -146,7 +146,7 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | Test Before You Trust: Run It Somewhere Safe (AI for Ops: the Safe Basics) | [`test-before-you-trust/`](test-before-you-trust/) |
 | [Editing Files in Linux: vim Essentials, nano and Config Files](https://youtu.be/gkKHpBAjBOg) | [`text-files-and-editors/`](text-files-and-editors/) |
 | [The Linux Filesystem Tree: /etc, /var, /proc, Paths and ls -l Explained](https://youtu.be/or3EGe7yHjk) | [`the-filesystem-tree/`](the-filesystem-tree/) |
-| The Setting That Was Silently Ignored: Fluent Bit's Tail DB | [`the-setting-silently-ignored/`](the-setting-silently-ignored/) |
+| [The Setting That Was Silently Ignored: Fluent Bit's Tail DB](https://youtu.be/rmfeSZlRXqs) | [`the-setting-silently-ignored/`](the-setting-silently-ignored/) |
 | [The TLS 1.3 Handshake, Step by Step](https://youtu.be/APC7KBXIiVc) | [`tls13-handshake-step-by-step/`](tls13-handshake-step-by-step/) |
 | [Try It: ping (How the Internet Works, No Experience Needed)](https://youtu.be/E2OFBxcqpBA) | [`try-it-ping/`](try-it-ping/) |
 | [Saving Every Version: Version Control in One Picture (DevOps from Zero, No Experience Needed)](https://youtu.be/ofcOzjv-UW0) | [`version-control-in-one-picture/`](version-control-in-one-picture/) |

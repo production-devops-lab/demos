@@ -2,7 +2,7 @@
 
 ![A Green Container Is Not Proof: Verify Every Change End to End](img/thumbnail.jpg)
 
-**Video:** coming soon on the [channel](https://www.youtube.com/@production-devops).
+**Video:** https://youtu.be/EKXu2ETD9Mw
 
 A one-line config change, made with sed, an agent restarted, a container that shows Up: change closed. Half the logs never arrived. We reproduce it: sed finds no line to change, says nothing and exits 0, and the container is green because it runs, not because it works. Then two habits that catch it every time: check each edit with grep -n (exit code 1 = the line is not there), and check delivery end to end with a marker line you write at one end and find at the other. The last lesson of case 1. Rootless Podman, real outputs. The lab, the challenge and its solution are in the demos repo.
 
