@@ -5,9 +5,7 @@
       ansible.builtin.copy:
         dest: /etc/acme-app.cache
         content: "cache=on\n"
-      when:
-        - acme_cache is defined
-        - acme_cache | bool
+      when: acme_cache | bool
     - name: RHEL family only
       ansible.builtin.debug:
         msg: "here dnf would install acme-cache"

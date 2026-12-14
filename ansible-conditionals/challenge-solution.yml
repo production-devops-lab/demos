@@ -1,31 +1,15 @@
 # Ansible Conditionals, challenge. An original practice task, not a real exam question.
 #
-# Task: on all prod hosts, check whether the user "deploy" exists. On the hosts where it does NOT exist,
-# append the host name to /tmp/missing-deploy.log. The check itself must never report changed or failed.
-#
-# Run it in the lesson folder (same ansible.cfg and inventory.ini):
+# Task: on all prod hosts, run a task ONLY on the servers of the db group.
+# Hint: group_names is a special variable: the list of groups the current server belongs to.
 #
 #   ansible-playbook challenge-solution.yml
-#   # check: ok on both nodes (never changed, never failed)
-#   # log:   changed where deploy is missing, skipping where it exists
-#   ssh node01 cat /tmp/missing-deploy.log
-#
-# Why rc > 1: "id deploy" exits 1 when the user does not exist. That is an answer, not an error.
-# Note: ansible.builtin.getent (database: passwd) is the module way to do the same check.
-- name: Hosts without the deploy user
+#   # node01 (app): skipping    node02 (db): ok
+- name: Only on database servers
   hosts: prod
   gather_facts: false
   tasks:
-    - name: Does deploy exist?
-      ansible.builtin.command: id deploy
-      register: deploy_user
-      changed_when: false
-      failed_when: deploy_user.rc > 1
-
-    - name: Log the hosts without it
-      ansible.builtin.lineinfile:
-        path: /tmp/missing-deploy.log
-        line: "{{ inventory_hostname }} has no deploy user"
-        create: true
-        mode: "0644"
-      when: deploy_user.rc == 1
+    - name: Say hello to the db servers
+      ansible.builtin.debug:
+        msg: "{{ inventory_hostname }} is a database server"
+      when: "'db' in group_names"
