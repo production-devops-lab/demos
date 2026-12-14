@@ -2,7 +2,7 @@
 
 ![Ansible Conditionals: Run a Task Only Where It Makes Sense (when)](img/thumbnail.jpg)
 
-**Video:** https://youtu.be/5c29YK8r1B0
+**Video:** https://youtu.be/bK3hDQ9tMkQ
 
 How does Ansible run a task on some servers and skip it on others? Before every task, for every host, it asks one yes/no question: the condition in "when". In this lesson we build that picture step by step, a gate in front of every server, then prove it on a two-node lab: a condition on a variable (and why a "yes" in quotes needs the bool filter), a condition on a fact Ansible discovers by itself, and how to combine two conditions with AND and OR. By the end you can look at a playbook and its variables and predict, before running it, which tasks will run and which will be skipped. Next lesson: loops.
 

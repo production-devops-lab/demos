@@ -14,7 +14,7 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | The Safe Loop, and Where Next (AI for Ops: the Safe Basics) | [`ai-zero-where-next/`](ai-zero-where-next/) |
 | [Ansible Ad Hoc Commands: command, shell, raw and One-Line Changes](https://youtu.be/rX_C5KA-WQM) | [`ansible-ad-hoc-commands/`](ansible-ad-hoc-commands/) |
 | [Preview Every Ansible Change Before It Happens: --check and --diff](https://youtu.be/bOFDCkKRoWc) | [`ansible-check-diff/`](ansible-check-diff/) |
-| [Ansible Conditionals: Run a Task Only Where It Makes Sense (when)](https://youtu.be/5c29YK8r1B0) | [`ansible-conditionals/`](ansible-conditionals/) |
+| [Ansible Conditionals: Run a Task Only Where It Makes Sense (when)](https://youtu.be/bK3hDQ9tMkQ) | [`ansible-conditionals/`](ansible-conditionals/) |
 | [Which ansible.cfg Is Ansible Really Using? Control Node Setup](https://youtu.be/I7rtw3gkGJo) | [`ansible-control-node-config/`](ansible-control-node-config/) |
 | [Ansible Error Handling: block, rescue and always](https://youtu.be/pPf6H5rfnZE) | [`ansible-error-handling/`](ansible-error-handling/) |
 | [Ansible Facts: setup, ansible_facts, Custom Facts, Fact Cache and Magic Variables](https://youtu.be/J0207sLmDo0) | [`ansible-facts/`](ansible-facts/) |
