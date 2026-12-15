@@ -1,10 +1,10 @@
-# Ansible Error Handling: block, rescue and always
+# Ansible Error Handling: until, block, rescue and always
 
-![Ansible Error Handling: block, rescue and always](img/thumbnail.jpg)
+![Ansible Error Handling: until, block, rescue and always](img/thumbnail.jpg)
 
-**Video:** https://youtu.be/pPf6H5rfnZE
+**Video:** https://youtu.be/vWseUHIMmkk
 
-Ansible error handling, step by step: a config deploy that fails its own check, and still ends green, because rescue put the old config back. block groups the tasks, rescue runs only when one of them fails, always runs every time. We read ansible_failed_task in rescue, see what rescued=1 means in the play recap (failed=0: the host is not counted as failed), run the same play with a good value, and compare rescue with ignore_errors. Exam tips included. Challenge and solution in the demos repo.
+A task failed: now what? Ansible error handling, built step by step as a picture. By default a failed task takes that server out of the play. If the failure is temporary, try again: until, retries and delay wait for acme-app to be ready (FAILED - RETRYING is not an error yet). If something really broke, repair it: block groups the deploy, rescue rolls back the config (ansible_failed_task tells you what broke), always records every attempt. Then we read the recap (rescued=1 with failed=0 is a success) and compare rescue with ignore_errors. Exam tips included. Challenge and solution in the demos repo.
 
 Part of an independent RHCE EX294 course. It is not affiliated with, sponsored by or endorsed by Red Hat.
 
@@ -14,6 +14,7 @@ Part of an independent RHCE EX294 course. It is not affiliated with, sponsored b
 - [`deploy.yml`](deploy.yml)
 - [`inventory.ini`](inventory.ini)
 - [`lab/up.sh`](lab/up.sh)
+- [`wait.yml`](wait.yml)
 - [`challenge-solution.yml`](challenge-solution.yml) (solution of the challenge: try it yourself first)
 
 ## What you need
@@ -27,21 +28,45 @@ The video runs these commands first, off screen:
 ```bash
 if [ -f .lab-reset ]; then bash lab/up.sh; else bash lab/up.sh reset && touch .lab-reset; fi >/dev/null 2>&1
 rm -rf ~/.ansible/cp
-ssh node01 "echo port=8080 | sudo tee /etc/acme-app.conf; sudo rm -f /etc/acme-app.conf.bak /srv/acme-deploy.log" >/dev/null 2>&1; true
+ssh node01 "echo port=8080 | sudo tee /etc/acme-app.conf; sudo rm -f /etc/acme-app.conf.bak /srv/acme-deploy.log /tmp/ready" >/dev/null 2>&1; true
 ```
 
 ## The lesson, step by step
 
 The same explanations as the video, with every command. Read it, then run it yourself.
 
+A play runs three tasks, on two servers. On node zero two, everything goes fine: three times ok. On node zero one, the second task fails. From that moment, node zero one is out: its remaining tasks do not run. That is the default. The other servers go on, and the recap counts node zero one as failed. So what can you do? It depends on why the task failed. If the failure is temporary, like a service that is still starting, you try again. That is until. If something really broke, you repair it, and you say so. That is block, rescue and always.
+
+### The plan
+
+Today: first, how to try again, with until. Then, how to repair, with block, rescue and always. And how to read the recap afterwards.
+
+You will need lessons eighteen and nineteen: conditionals and loops. And the lab, with node zero one in group app. The files are in the demo repository.
+
+### Try again: until
+
+First answer: try again. Our stand-in for acme app needs about seven seconds before it is ready. The first task starts it in the background, and moves on at once. The greater-than dash only folds a long command over two lines. The second task checks for the ready file. test dash f exits with zero when the file is there. register keeps the result. until: the task is finished only when this condition is true. If it is false, Ansible waits delay seconds, and tries again: up to retries more times. Try one: not ready yet. Ansible prints failed, retrying. That is not an error yet. Three seconds later, try two. Still not ready. Try three: the file is there. The condition is true, and the task is ok. Only if the last try is still false does the task fail. And changed when false: waiting changes nothing.
+
+We run it.
+
+```console
+$ ansible-playbook wait.yml
+```
+
+Failed, retrying, and then ok: the task waited until acme app was ready. Exactly the picture.
+
+### Repair: block and rescue
+
+Second answer: repair. A real case: deploy a new config for acme app, check it, and if the check fails, put the old one back. The play takes the new port from a variable: new port, eighty eighty by default. block groups tasks that belong together. Here: back up the current config, write the new one, then check it. The check: the line must be port, equals, and digits only. A typo like eighty x zero fails it. rescue runs only if a task in the block failed. Here, it copies the backup over the broken config. And it says which task failed: ansible failed task exists only inside rescue. always runs every time: after the block, or after rescue. It adds a line to a deploy log. So, with a typo: back up, write, the check fails, rescue restores, and always records. With a good value: the block succeeds, rescue is skipped, and always still records.
+
 ```console
 $ ansible-playbook deploy.yml -e new_port=80x0
 ```
 
-Ansible error handling: block, rescue and always. We deploy a new config to acme app.
+Now we try it, on purpose, with a typo.
 
 - `deploy.yml`: the playbook: back up, write, check
-deploy dot yml backs up the config, writes a new one, and checks it.
+deploy dot yml: back up, write, and check.
 
 - `-e new_port=80x0`: an extra variable, with a typo: 80x0
 Dash e sets the new port, with a typo: eighty, x, zero.
@@ -52,82 +77,7 @@ We run it.
 $ ansible-playbook deploy.yml -e new_port=80x0
 ```
 
-The check failed. Then Ansible put the old config back, logged the attempt, and the play ended without a failed host. That is block, rescue and always.
-
-### The plan
-
-Today: block, to group tasks that belong together. Rescue: it runs only when a task in the block fails. And always: it runs every time, failed or not.
-
-You will need lessons eighteen and nineteen: conditionals and loops. And the lab: node zero one, in group app.
-
-The block runs its tasks in order. If one fails, the rest of the block is skipped, and rescue runs. Then always runs, in both cases.
-
-### block
-
-```
-- name: Deploy the acme-app config
-  hosts: app
-  gather_facts: false
-  vars:
-    new_port: "8080"
-  tasks:
-    - name: Deploy, check, roll back if needed
-      block:
-```
-
-A play on the app group, without facts. new port is a variable: eighty eighty by default. Dash e changes it. Then the tasks. One named task holds a block: the tasks inside belong together.
-
-```
-        - name: Back up the current config
-          ansible.builtin.copy:
-            src: /etc/acme-app.conf
-            dest: /etc/acme-app.conf.bak
-            remote_src: true
-        - name: Write the new config
-          ansible.builtin.copy:
-            dest: /etc/acme-app.conf
-            content: "port={{ new_port }}\n"
-```
-
-First, a backup of the current config, made on the node itself: remote source, true. Then the new config, with the new port.
-
-```
-        - name: Check the new config
-          ansible.builtin.command: grep -Eq '^port=[0-9]+$' /etc/acme-app.conf
-          changed_when: false
-```
-
-Then a check: the line must be port, equals, and digits only. Eighty x zero fails it. A check never changes anything.
-
-### rescue and always
-
-```
-      rescue:
-        - name: Put the old config back
-          ansible.builtin.copy:
-            src: /etc/acme-app.conf.bak
-            dest: /etc/acme-app.conf
-            remote_src: true
-        - name: Say what failed
-          ansible.builtin.debug:
-            msg: "Rolled back: {{ ansible_failed_task.name }} failed"
-```
-
-Rescue runs only if a task in the block failed. It copies the backup over the broken config. And it says which task failed: ansible failed task, a variable that exists only in rescue.
-
-```
-      always:
-        - name: Record the attempt
-          ansible.builtin.lineinfile:
-            path: /srv/acme-deploy.log
-            line: "deploy port={{ new_port }}"
-            create: true
-            mode: "0644"
-```
-
-Always runs every time: after the block, or after rescue. It adds a line to a deploy log, so every attempt leaves a trace.
-
-After the failed run, which port does node zero one have?
+The check failed, rescue put the old config back, always logged the attempt. Which port does node zero one have now?
 
 ```console
 $ ssh node01 cat /etc/acme-app.conf
@@ -139,29 +89,28 @@ The old one: the rollback worked. Now a good value, nine zero nine zero.
 $ ansible-playbook deploy.yml -e new_port=9090
 ```
 
-The check passes, rescue does not run, always does. And the log has both attempts.
+The check passes, rescue is skipped, always runs. And the log keeps both attempts.
 
 ```console
 $ ssh node01 cat /srv/acme-deploy.log
 ```
 
-Back to the first recap. A task failed, and rescue handled it: rescued equals one. So the host is not counted as failed: failed equals zero, and the play goes on. If a task in rescue fails too, then the host fails.
+### Read the recap
 
-Compare with ignore errors: it skips the error and goes on, but repairs nothing. Rescue reacts: it rolls back, and reports. Rule of thumb: if you can fix the error, use rescue.
-
-Exam tips. rescue and always sit at the same indent as block. A when on the block applies to every task inside it. And read the recap: failed zero with rescued one is a success.
+Back to the first recap. A task failed, and rescue handled it: rescued, one. So the host is not counted as failed. failed is zero, and the play goes on. But if a task inside rescue fails too, then the host fails. Compare with ignore errors. Ansible notes the error, and goes on, but nothing is repaired. The recap counts it as ignored. Rescue reacts: it rolls back, and reports. Rule of thumb: temporary, try again with until. Broken, repair with rescue. Ignore errors only when the failure truly does not matter.
 
 ### Recap
 
-To recap: block groups, rescue repairs, always records. Inside rescue, ansible failed task tells you what broke, and the recap shows rescued. Challenge: install a package that does not exist, and on failure write a note in a file. Solution in the demo repository.
+To recap: until, retries and delay try again until the condition is true. To wait for a port or a file, the wait for module is built for it. block groups, rescue repairs, always records. rescue and always sit at the same indent as block. In the recap, failed zero with rescued one is a success. Challenge: install a package that does not exist, and on failure write a note in a file. Solution in the demo repository.
 
-Fail, repair, record: that is error handling. Next in this course: dynamic inventory and targeting. Subscribe, and it finds you.
+Now a failure is something you plan for. Next question: where does the list of servers come from? Subscribe, and it finds you.
 
 ## All the commands, to copy
 
 Run them from inside this folder, in this order (some are expected to fail: that is the point of the demo).
 
 ```bash
+ansible-playbook wait.yml
 ansible-playbook deploy.yml -e new_port=80x0
 ssh node01 cat /etc/acme-app.conf
 ansible-playbook deploy.yml -e new_port=9090

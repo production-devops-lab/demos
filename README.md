@@ -16,11 +16,11 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | [Preview Every Ansible Change Before It Happens: --check and --diff](https://youtu.be/bOFDCkKRoWc) | [`ansible-check-diff/`](ansible-check-diff/) |
 | [Ansible Conditionals: Run a Task Only Where It Makes Sense (when)](https://youtu.be/bK3hDQ9tMkQ) | [`ansible-conditionals/`](ansible-conditionals/) |
 | [Which ansible.cfg Is Ansible Really Using? Control Node Setup](https://youtu.be/I7rtw3gkGJo) | [`ansible-control-node-config/`](ansible-control-node-config/) |
-| [Ansible Error Handling: block, rescue and always](https://youtu.be/pPf6H5rfnZE) | [`ansible-error-handling/`](ansible-error-handling/) |
+| [Ansible Error Handling: until, block, rescue and always](https://youtu.be/vWseUHIMmkk) | [`ansible-error-handling/`](ansible-error-handling/) |
 | [Ansible Facts: setup, ansible_facts, Custom Facts, Fact Cache and Magic Variables](https://youtu.be/J0207sLmDo0) | [`ansible-facts/`](ansible-facts/) |
 | [Ansible Handlers: Restart Only When Something Changed (notify, flush, listen)](https://youtu.be/9cPjV6htswg) | [`ansible-handlers/`](ansible-handlers/) |
 | [Ansible Inventories: Groups, Ranges and Patterns That Hit the Right Hosts](https://youtu.be/dbTDGsLU14E) | [`ansible-inventories/`](ansible-inventories/) |
-| [Ansible Loops: loop, loop_control and until](https://youtu.be/lOttBNR8byk) | [`ansible-loops/`](ansible-loops/) |
+| [Ansible Loops Explained: One Task, Many Items (loop, item, results)](https://youtu.be/vs2fdjrgXPI) | [`ansible-loops/`](ansible-loops/) |
 | [ansible-doc: Find Any Ansible Module and Read Its Docs Offline](https://youtu.be/OrIu5SMOjUM) | [`ansible-modules-and-docs/`](ansible-modules-and-docs/) |
 | [Ansible Modules: Ready-Made Tasks, file and copy (No Experience Needed)](https://youtu.be/UluSlQqApNg) | [`ansible-modules-ready-made/`](ansible-modules-ready-made/) |
 | [Ansible register and Jinja2 Filters: Catch a Task's Result, Then Shape It](https://youtu.be/ppBjWKICqtM) | [`ansible-register-and-filters/`](ansible-register-and-filters/) |
