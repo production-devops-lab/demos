@@ -1,0 +1,15 @@
+# YAML for Ansible, challenge: add a list of two users, each with a name and a shell.
+# An original practice task, not a real exam question.
+name: node01
+role: app
+packages:
+  - nginx
+  - git
+backup:
+  enabled: true
+  hour: 2
+users:              # a list...
+  - name: alice     # ...of small dictionaries: one dash per user
+    shell: /bin/bash
+  - name: bob
+    shell: /bin/sh

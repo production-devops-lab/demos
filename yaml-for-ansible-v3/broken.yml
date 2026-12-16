@@ -1,0 +1,7 @@
+- name: The welcome message, the same everywhere
+  hosts: all
+  tasks:
+    - name: Write /etc/motd
+       ansible.builtin.copy:
+        dest: /etc/motd
+        content: "Welcome to acme-app.\n"

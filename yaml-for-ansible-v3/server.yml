@@ -1,0 +1,8 @@
+name: node01
+role: app
+packages:
+  - nginx
+  - git
+backup:
+  enabled: true
+  hour: 2

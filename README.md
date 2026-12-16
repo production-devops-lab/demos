@@ -72,6 +72,7 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | [How a Kubernetes Cluster Is Built: kubeadm, Certificates and kubeconfig](https://youtu.be/COD5qqO0emI) | [`how-a-cluster-is-built/`](how-a-cluster-is-built/) |
 | [How Ansible Really Works: SSH, Python and Idempotency, Step by Step](https://youtu.be/U0oEk5AXrZA) | [`how-ansible-works/`](how-ansible-works/) |
 | [How Ansible Works, Drawn: Control Node, SSH and Modules (No Experience Needed)](https://youtu.be/0dZMvQpGprg) | [`how-ansible-works-drawn/`](how-ansible-works-drawn/) |
+| [How Ansible Works: Control Node, SSH and Modules, Step by Step](https://youtu.be/6CYZRbgh36s) | [`how-ansible-works-v3/`](how-ansible-works-v3/) |
 | [How the Internet Is Layered: Encapsulation on a Real Packet (Linux Lab, tcpdump)](https://youtu.be/RuLUmcPWsA0) | [`how-the-internet-is-layered/`](how-the-internet-is-layered/) |
 | [How the Shell Reads Your Command: Builtins, PATH, Aliases and History](https://youtu.be/h1M-xueelQE) | [`how-the-shell-reads-a-command/`](how-the-shell-reads-a-command/) |
 | [How to Become an SRE: The Skills That Actually Matter](https://youtu.be/-MBG5LxuDsY) | [`how-to-become-an-sre/`](how-to-become-an-sre/) |
@@ -126,6 +127,7 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | [RHCE EX294 Mock Exam 1, Solved Step by Step (Original Tasks)](https://youtu.be/7WFErJnBsmM) | [`rhce-ex294-mock-exam-1/`](rhce-ex294-mock-exam-1/) |
 | [RHCE EX294 Objectives Map: Every Exam Topic and Where to Learn It](https://youtu.be/Ltdi5Q5AvfM) | [`rhce-ex294-objectives-map/`](rhce-ex294-objectives-map/) |
 | [The RHCE Exam (EX294) Explained, Plus a Lab You Can Build Today](https://youtu.be/Fih0METh0Lo) | [`rhce-exam-and-lab/`](rhce-exam-and-lab/) |
+| [The RHCE Exam (EX294) Explained Simply: What It Asks and How It's Graded (2026)](https://youtu.be/r3nRyHGD1nw) | [`rhce-exam-explained-2026/`](rhce-exam-explained-2026/) |
 | [Safe Kubernetes Rollouts: maxSurge, rollout status and rollout undo](https://youtu.be/I7LGVoCgWUo) | [`rollout-undo/`](rollout-undo/) |
 | [Run It Twice, Nothing Breaks: Idempotency in Ansible (No Experience Needed)](https://youtu.be/-RX6SD_syXc) | [`run-it-twice-nothing-breaks/`](run-it-twice-nothing-breaks/) |
 | [Running It: chmod +x (Shell Scripting from Zero)](https://youtu.be/geM8LQ1XSBc) | [`running-it-chmod-x/`](running-it-chmod-x/) |
@@ -167,11 +169,13 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | [Who Signs Certificates (HTTPS and Certificates, No Experience Needed)](https://youtu.be/bOFkLKtFNhg) | [`who-signs-certificates/`](who-signs-certificates/) |
 | Why AI Answers Can Be Wrong and Sound Right (AI for Ops: the Safe Basics) | [`why-ai-sounds-right-when-wrong/`](why-ai-sounds-right-when-wrong/) |
 | [Why Automate? Ten Servers by Hand (Ansible from Zero, No Experience Needed)](https://youtu.be/ghkJtTYfEFs) | [`why-automate-ten-servers/`](why-automate-ten-servers/) |
+| [Why Automate? Ten Servers by Hand vs One Ansible Playbook](https://youtu.be/PFuLhVP1lEs) | [`why-automate-v3/`](why-automate-v3/) |
 | [Why Kubernetes Exists: From One Server to Many (No Experience Needed)](https://youtu.be/oLztxycFOdg) | [`why-kubernetes-exists/`](why-kubernetes-exists/) |
 | Why Save Versions? The Problem Git Solves (Git from Zero, No Experience Needed) | [`why-save-versions/`](why-save-versions/) |
 | [Writing Shell Scripts: Arguments, if, case, Loops, Functions and Exit Codes](https://youtu.be/-84_S4OSUFg) | [`writing-shell-scripts/`](writing-shell-scripts/) |
 | [YAML Comments and Multi-line Text: # - and › (YAML from Zero, No Experience Needed)](https://youtu.be/PyhwXlLBxio) | [`yaml-comments-and-multiline/`](yaml-comments-and-multiline/) |
 | [YAML for Ansible in Five Minutes: Keys, Lists and Spaces (No Experience Needed)](https://youtu.be/SvjDtckCUU8) | [`yaml-for-ansible/`](yaml-for-ansible/) |
+| [YAML for Ansible, Explained Simply: Keys, Lists and Spaces](https://youtu.be/4_W7GXP5sXA) | [`yaml-for-ansible-v3/`](yaml-for-ansible-v3/) |
 | [YAML Keys and Values: the Colon and the Space (YAML from Zero, No Experience Needed)](https://youtu.be/gpP7KMUjj04) | [`yaml-keys-and-values/`](yaml-keys-and-values/) |
 | [YAML Lists: One Item per Dash (YAML from Zero, No Experience Needed)](https://youtu.be/JE_cUSMFDG4) | [`yaml-lists/`](yaml-lists/) |
 | [YAML Nesting: Why Spaces Matter (YAML from Zero, No Experience Needed)](https://youtu.be/7NwMrQP7Kgo) | [`yaml-nesting-and-spaces/`](yaml-nesting-and-spaces/) |
