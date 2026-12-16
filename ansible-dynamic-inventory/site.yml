@@ -1,0 +1,7 @@
+- name: Who is in the inventory today?
+  hosts: all
+  gather_facts: false
+  tasks:
+    - name: Say where I run
+      ansible.builtin.debug:
+        msg: "{{ inventory_hostname }}: group {{ group_names | join(',') }}, env {{ env }}"

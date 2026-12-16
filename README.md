@@ -16,6 +16,7 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | [Preview Every Ansible Change Before It Happens: --check and --diff](https://youtu.be/bOFDCkKRoWc) | [`ansible-check-diff/`](ansible-check-diff/) |
 | [Ansible Conditionals: Run a Task Only Where It Makes Sense (when)](https://youtu.be/bK3hDQ9tMkQ) | [`ansible-conditionals/`](ansible-conditionals/) |
 | [Which ansible.cfg Is Ansible Really Using? Control Node Setup](https://youtu.be/I7rtw3gkGJo) | [`ansible-control-node-config/`](ansible-control-node-config/) |
+| [Ansible Dynamic Inventory and Targeting: Where the Server List Comes From](https://youtu.be/KmW9ZPgjA2M) | [`ansible-dynamic-inventory/`](ansible-dynamic-inventory/) |
 | [Ansible Error Handling: until, block, rescue and always](https://youtu.be/vWseUHIMmkk) | [`ansible-error-handling/`](ansible-error-handling/) |
 | [Ansible Facts: setup, ansible_facts, Custom Facts, Fact Cache and Magic Variables](https://youtu.be/J0207sLmDo0) | [`ansible-facts/`](ansible-facts/) |
 | [Ansible Handlers: Restart Only When Something Changed (notify, flush, listen)](https://youtu.be/9cPjV6htswg) | [`ansible-handlers/`](ansible-handlers/) |

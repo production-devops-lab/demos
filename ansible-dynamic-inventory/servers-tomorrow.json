@@ -1,0 +1,5 @@
+[
+  {"name": "node01", "role": "app", "env": "prod", "state": "running"},
+  {"name": "node02", "role": "db", "env": "prod", "state": "stopped"},
+  {"name": "node03", "role": "app", "env": "prod", "state": "stopped"}
+]
