@@ -15,12 +15,14 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | [Ansible Ad Hoc Commands: command, shell, raw and One-Line Changes](https://youtu.be/rX_C5KA-WQM) | [`ansible-ad-hoc-commands/`](ansible-ad-hoc-commands/) |
 | [Preview Every Ansible Change Before It Happens: --check and --diff](https://youtu.be/bOFDCkKRoWc) | [`ansible-check-diff/`](ansible-check-diff/) |
 | [Ansible Conditionals: Run a Task Only Where It Makes Sense (when)](https://youtu.be/bK3hDQ9tMkQ) | [`ansible-conditionals/`](ansible-conditionals/) |
+| Which ansible.cfg Is Ansible Using? The Control Node Config, Explained Simply | [`ansible-config-v3/`](ansible-config-v3/) |
 | [Which ansible.cfg Is Ansible Really Using? Control Node Setup](https://youtu.be/I7rtw3gkGJo) | [`ansible-control-node-config/`](ansible-control-node-config/) |
 | [Ansible Dynamic Inventory and Targeting: Where the Server List Comes From](https://youtu.be/KmW9ZPgjA2M) | [`ansible-dynamic-inventory/`](ansible-dynamic-inventory/) |
 | [Ansible Error Handling: until, block, rescue and always](https://youtu.be/vWseUHIMmkk) | [`ansible-error-handling/`](ansible-error-handling/) |
 | [Ansible Facts: setup, ansible_facts, Custom Facts, Fact Cache and Magic Variables](https://youtu.be/J0207sLmDo0) | [`ansible-facts/`](ansible-facts/) |
 | [Ansible Handlers: Restart Only When Something Changed (notify, flush, listen)](https://youtu.be/9cPjV6htswg) | [`ansible-handlers/`](ansible-handlers/) |
 | [Ansible Inventories: Groups, Ranges and Patterns That Hit the Right Hosts](https://youtu.be/dbTDGsLU14E) | [`ansible-inventories/`](ansible-inventories/) |
+| Ansible Inventory Explained Simply: Groups, Ranges and Patterns | [`ansible-inventory-v3/`](ansible-inventory-v3/) |
 | [Ansible Loops Explained: One Task, Many Items (loop, item, results)](https://youtu.be/vs2fdjrgXPI) | [`ansible-loops/`](ansible-loops/) |
 | [ansible-doc: Find Any Ansible Module and Read Its Docs Offline](https://youtu.be/OrIu5SMOjUM) | [`ansible-modules-and-docs/`](ansible-modules-and-docs/) |
 | [Ansible Modules: Ready-Made Tasks, file and copy (No Experience Needed)](https://youtu.be/UluSlQqApNg) | [`ansible-modules-ready-made/`](ansible-modules-ready-made/) |
@@ -98,6 +100,7 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | [Is Production Healthy? Logs, Metrics and Alerts (DevOps from Zero, No Experience Needed)](https://youtu.be/nCQOsEF2hcc) | [`logs-metrics-alerts/`](logs-metrics-alerts/) |
 | Looking Back: git log (Git from Zero, No Experience Needed) | [`looking-back-git-log/`](looking-back-git-log/) |
 | [Making Folders in the Linux Terminal: mkdir (No Experience Needed)](https://youtu.be/E2sdvqy5IHQ) | [`making-folders-mkdir/`](making-folders-mkdir/) |
+| Preparing Ansible Managed Nodes: SSH Keys, sudo and become, Explained Simply | [`managed-nodes-v3/`](managed-nodes-v3/) |
 | [Moving Around in the Linux Terminal: cd (No Experience Needed)](https://youtu.be/DpQi_sZ8T0U) | [`moving-around-cd/`](moving-around-cd/) |
 | [Ansible Plays, become and serial: One Playbook, Many Groups, Rolling Batches](https://youtu.be/NYSKGVOSk7Y) | [`multiple-plays-and-become/`](multiple-plays-and-become/) |
 | [Is It the Network, TLS or the App? 3 Commands That Tell You](https://youtu.be/mdFgxKXBI8g) | [`network-tls-or-app/`](network-tls-or-app/) |
