@@ -2,7 +2,7 @@
 
 ![Which ansible.cfg Is Ansible Using? The Control Node Config, Explained Simply](img/thumbnail.jpg)
 
-**Video:** coming soon on the [channel](https://www.youtube.com/@production-devops).
+**Video:** https://youtu.be/Cth1Y1RwHO8
 
 Which settings is Ansible really using? The same command works in one folder and finds no hosts in another, because Ansible reads ONE configuration file, found in four places in order: the ANSIBLE_CONFIG variable, ./ansible.cfg, ~/.ansible.cfg, /etc/ansible/ansible.cfg. The first one wins, and files are never merged. Then we read our ansible.cfg line by line, with a picture of what each line does (inventory, remote_user, forks, interpreter_python, become), prove it with ansible --version, ansible-config dump --only-changed and a whoami that answers root, and finish with two traps. Lesson 5 of "Ansible from Zero to RHCE (EX294)".
 

@@ -2,7 +2,7 @@
 
 ![Preparing Ansible Managed Nodes: SSH Keys, sudo and become, Explained Simply](img/thumbnail.jpg)
 
-**Video:** coming soon on the [channel](https://www.youtube.com/@production-devops).
+**Video:** https://youtu.be/xJBiPxo9DZ0
 
 What does a server need before Ansible can manage it? A checklist of five: an SSH server, a dedicated automation user, login with a key instead of a password, sudo without a password (that is what become uses), and Python. We see how a key login really works (private key, public key, authorized_keys, a challenge only the private key can answer), the exact commands to prepare a real server (useradd, a sudoers.d file checked with visudo, ssh-keygen, ssh-copy-id), and then we check every item of the list on a lab server, ending with a ping that proves them all at once. The lab script that prepares two nodes on one Linux machine is in the demos repo. Lesson 7 of "Ansible from Zero to RHCE (EX294)".
 

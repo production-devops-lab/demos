@@ -2,7 +2,7 @@
 
 ![Ansible Inventory Explained Simply: Groups, Ranges and Patterns](img/thumbnail.jpg)
 
-**Video:** coming soon on the [channel](https://www.youtube.com/@production-devops).
+**Video:** https://youtu.be/hKc15jF199c
 
 How do you tell Ansible exactly which servers to touch? With an inventory: the list of your servers and the groups they belong to. We build one as a picture first (web, db, a group of groups called prod, staging, and the group all), then as a real INI file (node[01:02] ranges, [prod:children]), and pick servers with patterns: one group, web:db (either), all:!staging (all but), prod:&web (both), and --limit. Proof with ansible-inventory --graph and --list-hosts, then a real ping. Lesson 6 of "Ansible from Zero to RHCE (EX294)".
 
