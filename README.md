@@ -13,7 +13,7 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | [I Asked an AI for an Ansible Playbook. 6 Bugs a Senior Engineer Would Catch](https://youtu.be/lwxMEYYR5uk) | [`ai-playbook-review/`](ai-playbook-review/) |
 | The Safe Loop, and Where Next (AI for Ops: the Safe Basics) | [`ai-zero-where-next/`](ai-zero-where-next/) |
 | [Ansible Ad Hoc Commands: command, shell, raw and One-Line Changes](https://youtu.be/rX_C5KA-WQM) | [`ansible-ad-hoc-commands/`](ansible-ad-hoc-commands/) |
-| Ansible Ad Hoc Commands: Change Many Servers With One Line, Explained Simply | [`ansible-ad-hoc-v3/`](ansible-ad-hoc-v3/) |
+| [Ansible Ad Hoc Commands: Change Many Servers With One Line, Explained Simply](https://youtu.be/AetAypZDnKU) | [`ansible-ad-hoc-v3/`](ansible-ad-hoc-v3/) |
 | [Preview Every Ansible Change Before It Happens: --check and --diff](https://youtu.be/bOFDCkKRoWc) | [`ansible-check-diff/`](ansible-check-diff/) |
 | [Ansible Conditionals: Run a Task Only Where It Makes Sense (when)](https://youtu.be/bK3hDQ9tMkQ) | [`ansible-conditionals/`](ansible-conditionals/) |
 | [Which ansible.cfg Is Ansible Using? The Control Node Config, Explained Simply](https://youtu.be/Cth1Y1RwHO8) | [`ansible-config-v3/`](ansible-config-v3/) |
@@ -27,7 +27,7 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | [Ansible Loops Explained: One Task, Many Items (loop, item, results)](https://youtu.be/vs2fdjrgXPI) | [`ansible-loops/`](ansible-loops/) |
 | [ansible-doc: Find Any Ansible Module and Read Its Docs Offline](https://youtu.be/OrIu5SMOjUM) | [`ansible-modules-and-docs/`](ansible-modules-and-docs/) |
 | [Ansible Modules: Ready-Made Tasks, file and copy (No Experience Needed)](https://youtu.be/UluSlQqApNg) | [`ansible-modules-ready-made/`](ansible-modules-ready-made/) |
-| Ansible Modules and ansible-doc: Find Any Module and Its Options Offline, Explained Simply | [`ansible-modules-v3/`](ansible-modules-v3/) |
+| [Ansible Modules and ansible-doc: Find Any Module and Its Options Offline, Explained Simply](https://youtu.be/gyaaucDbuPo) | [`ansible-modules-v3/`](ansible-modules-v3/) |
 | [Ansible register and Jinja2 Filters: Catch a Task's Result, Then Shape It](https://youtu.be/ppBjWKICqtM) | [`ansible-register-and-filters/`](ansible-register-and-filters/) |
 | [Your Ansible Tests Pass. One Group of Servers Is Still Broken.](https://youtu.be/S9vxvmT0Alw) | [`ansible-test-targets/`](ansible-test-targets/) |
 | [Ansible Variables and Precedence: Which Value Wins? (vars, group_vars, host_vars, -e)](https://youtu.be/BgkpOOleZmg) | [`ansible-variables-precedence/`](ansible-variables-precedence/) |

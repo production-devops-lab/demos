@@ -2,7 +2,7 @@
 
 ![Ansible Ad Hoc Commands: Change Many Servers With One Line, Explained Simply](img/thumbnail.jpg)
 
-**Video:** coming soon on the [channel](https://www.youtube.com/@production-devops).
+**Video:** https://youtu.be/AetAypZDnKU
 
 How do you change many servers with one line? With an ad hoc command: ansible, a pattern (which servers), -m and a module (which tool), -a and its arguments, and -b to become root. We build the line piece by piece, see why the default command module prints a redirection as plain text while the shell module runs it, write /etc/motd on two servers with the copy module (FAILED without -b, CHANGED, then SUCCESS: nothing to do), preview a change with --check, and decide when a one-liner is enough and when you need a playbook. Lesson 8 of "Ansible from Zero to RHCE (EX294)".
 

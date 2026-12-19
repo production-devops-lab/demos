@@ -2,7 +2,7 @@
 
 ![Ansible Modules and ansible-doc: Find Any Module and Its Options Offline, Explained Simply](img/thumbnail.jpg)
 
-**Video:** coming soon on the [channel](https://www.youtube.com/@production-devops).
+**Video:** https://youtu.be/gyaaucDbuPo
 
 How do you find the right module, and its options, with no internet? Every module has a full name in three parts (namespace, collection, module: ansible.builtin.group), and ansible-core ships about seventy of them. Then three steps that work anywhere, the exam included: find the module with ansible-doc -l and grep, read its page (red options are required, default means you can leave it out, choices are the only valid values), and copy the EXAMPLES section. We finish by creating a group on two servers with the module we just found. Lesson 9 of "Ansible from Zero to RHCE (EX294)".
 
