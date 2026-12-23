@@ -1,0 +1,7 @@
+---
+- name: Prepare the data folder
+  hosts: web
+  become: true
+  tasks:
+    - name: Create the data folder
+      ansible.builtin.command: mkdir /opt/acme-data

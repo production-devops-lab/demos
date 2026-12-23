@@ -1,0 +1,26 @@
+---
+# Lesson 13 challenge: the banner task notifies a second handler, "Reload banner".
+- name: Configure acme-app
+  hosts: web
+  become: true
+  tasks:
+    - name: Write the app config
+      ansible.builtin.copy:
+        content: "port=8080\n"
+        dest: /etc/acme-app.conf
+      notify: Restart acme-app
+
+    - name: Write the app banner
+      ansible.builtin.copy:
+        content: "acme-app v2\n"
+        dest: /etc/acme-app.banner
+      notify:
+        - Restart acme-app
+        - Reload banner
+
+  handlers:
+    - name: Restart acme-app
+      ansible.builtin.shell: echo "restarted $(date +%T)" >> /srv/acme-app-restarts.log
+
+    - name: Reload banner
+      ansible.builtin.shell: echo "banner reloaded $(date +%T)" >> /srv/acme-app-restarts.log

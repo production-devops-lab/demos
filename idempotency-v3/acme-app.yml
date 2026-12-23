@@ -1,0 +1,14 @@
+---
+- name: Prepare acme-app
+  hosts: web
+  become: true
+  tasks:
+    - name: Create the app folder
+      ansible.builtin.file:
+        path: /opt/acme-app
+        state: directory
+
+    - name: Write the welcome file
+      ansible.builtin.copy:
+        content: "Welcome to acme-app\n"
+        dest: /opt/acme-app/welcome.txt

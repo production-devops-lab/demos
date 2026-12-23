@@ -1,0 +1,17 @@
+---
+- name: Configure acme-app
+  hosts: web
+  become: true
+  tasks:
+    - name: Write the app config
+      ansible.builtin.copy:
+        dest: /etc/acme-app.conf
+        content: |
+          port=8080
+          workers=8
+      notify: Restart acme-app
+
+  handlers:
+    # the lab has no systemd: our "restart" writes one line to a log
+    - name: Restart acme-app
+      ansible.builtin.shell: echo "restarted $(date +%T)" >> /srv/acme-app-restarts.log

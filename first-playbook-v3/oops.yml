@@ -1,0 +1,13 @@
+---
+- name: Prepare acme-api
+  hosts: web
+  tasks:
+    - name: Create the api folder
+      ansible.builtin.file:
+        path: /opt/acme-api
+        state: directory
+
+    - name: Write the welcome file
+      ansible.builtin.copy:
+        content: "Welcome to acme-api\n"
+        dest: /opt/acme-api/welcome.txt

@@ -44,6 +44,7 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | Branches, Drawn (Git from Zero, No Experience Needed) | [`branches-drawn/`](branches-drawn/) |
 | [Build Your RHCE Practice Lab, Step by Step (Control Node + Two Managed Nodes)](https://youtu.be/kgIILpgiMD0) | [`build-your-rhce-practice-lab/`](build-your-rhce-practice-lab/) |
 | [Linux Capabilities, Simply: Read Every Log Without Being Root](https://youtu.be/KbaA23p8TdY) | [`capabilities-read-logs-without-root/`](capabilities-read-logs-without-root/) |
+| Ansible Check Mode and Diff: See Every Change Before It Happens, Explained Simply | [`check-diff-v3/`](check-diff-v3/) |
 | Choosing What to Save: git add (Git from Zero, No Experience Needed) | [`choosing-what-to-save-git-add/`](choosing-what-to-save-git-add/) |
 | [The CKAD Exam Explained (Kubernetes v1.37), Plus a Lab You Can Build Today](https://youtu.be/I6fPl-tnUq8) | [`ckad-exam-and-lab/`](ckad-exam-and-lab/) |
 | [Clients and Servers: Who Asks, Who Answers (How the Internet Works, No Experience Needed)](https://youtu.be/8gHCM1211hs) | [`clients-and-servers/`](clients-and-servers/) |
@@ -67,11 +68,13 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | [Exit Codes: Did It Work? (Shell Scripting from Zero)](https://youtu.be/beay_lSeucw) | [`exit-codes-did-it-work/`](exit-codes-did-it-work/) |
 | [Expired, Wrong Name, Untrusted: What to Check (HTTPS and Certificates, No Experience Needed)](https://youtu.be/_kyG35sqFlw) | [`expired-wrong-name-untrusted/`](expired-wrong-name-untrusted/) |
 | [The find -o Bug Almost Everyone Writes (and the One-Character Fix)](https://youtu.be/CeFtExfmAZM) | [`find-or-precedence/`](find-or-precedence/) |
+| Your First Ansible Playbook: Write the Steps Once, Run Them Everywhere, Explained Simply | [`first-playbook-v3/`](first-playbook-v3/) |
 | [Your First Script and the Shebang (Shell Scripting from Zero)](https://youtu.be/yZtIlyYiwlI) | [`first-script-and-shebang/`](first-script-and-shebang/) |
 | [Forwarding and Routing Tables: Default Route, Longest Prefix Match and ip_forward, on a Real Router](https://youtu.be/RWdOY3A0nXY) | [`forwarding-and-routing-tables/`](forwarding-and-routing-tables/) |
 | [From Code to Users: the Journey of an App (DevOps from Zero, No Experience Needed)](https://youtu.be/7AdM3nJM8ic) | [`from-code-to-users/`](from-code-to-users/) |
 | [Getting a Linux Terminal on Your Computer: Windows, Mac or Browser (No Experience Needed)](https://youtu.be/VypQL1AVYEk) | [`getting-a-linux-terminal/`](getting-a-linux-terminal/) |
 | GitHub: Your Repository Online (Git from Zero, No Experience Needed) | [`github-your-repository-online/`](github-your-repository-online/) |
+| Ansible Handlers: Restart a Service Only When Its Config Changed, Explained Simply | [`handlers-v3/`](handlers-v3/) |
 | [Your Home Network and the Router (How the Internet Works, No Experience Needed)](https://youtu.be/oGrcjJicm6Y) | [`home-network-and-router/`](home-network-and-router/) |
 | [How a Kubernetes Cluster Is Built: kubeadm, Certificates and kubeconfig](https://youtu.be/COD5qqO0emI) | [`how-a-cluster-is-built/`](how-a-cluster-is-built/) |
 | [How Ansible Really Works: SSH, Python and Idempotency, Step by Step](https://youtu.be/U0oEk5AXrZA) | [`how-ansible-works/`](how-ansible-works/) |
@@ -83,6 +86,7 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | [HSTS Explained: Why You Can't Click "Proceed Anyway"](https://youtu.be/3qI4BNjC8Y8) | [`hsts-explained/`](hsts-explained/) |
 | [HTTP and HTTPS: a Postcard and a Sealed Letter (HTTPS and Certificates, No Experience Needed)](https://youtu.be/4L2QylvxcJE) | [`http-and-https-postcard-letter/`](http-and-https-postcard-letter/) |
 | [Where Next: What You Can Do Now (HTTPS and Certificates, No Experience Needed)](https://youtu.be/XaLhSf_tQ2Y) | [`https-zero-where-next/`](https-zero-where-next/) |
+| Run It Twice: Ansible Idempotency Explained Simply (and the Tasks That Break It) | [`idempotency-v3/`](idempotency-v3/) |
 | [kubectl create vs apply: Stop Your Cluster Drifting From Git](https://youtu.be/FgkpneZH1Yc) | [`imperative-vs-declarative/`](imperative-vs-declarative/) |
 | [Inside kube-proxy: EndpointSlices and the iptables Rules Behind a Service](https://youtu.be/bqstkiMNRA0) | [`inside-kube-proxy/`](inside-kube-proxy/) |
 | [Addresses for Computers: IP Addresses (How the Internet Works, No Experience Needed)](https://youtu.be/zpSsm9c7Kdw) | [`ip-addresses-simply/`](ip-addresses-simply/) |
@@ -112,6 +116,7 @@ Every folder matches one video. Everything runs in a throwaway directory or cont
 | [Linux Permissions and Ownership: rwx, chmod, chown, umask, setuid, setgid and sticky](https://youtu.be/HKb_dzHXP_I) | [`permissions-and-ownership/`](permissions-and-ownership/) |
 | [Your Logs Vanish After Reboot? Make journald Persistent (the Right Way)](https://youtu.be/_TfFevUPuqE) | [`persistent-journald/`](persistent-journald/) |
 | [Pipes, Redirection and Expansion: What the Shell Does Before Your Command Runs](https://youtu.be/qaRT-9rcPek) | [`pipes-redirection-expansion/`](pipes-redirection-expansion/) |
+| Several Plays and become in One Ansible Playbook: Different Jobs for Different Servers, Explained Simply | [`plays-and-become-v3/`](plays-and-become-v3/) |
 | [What Really Happens When You Create a Pod](https://youtu.be/ppFUJIgkOdQ) | [`pod-lifecycle/`](pod-lifecycle/) |
 | [Anatomy of a Production-Ready podman run (Every Flag Explained)](https://youtu.be/wJY6khjU9C8) | [`podman-run-anatomy/`](podman-run-anatomy/) |
 | [Ports: Which Program Answers (How the Internet Works, No Experience Needed)](https://youtu.be/Mwz46broR68) | [`ports-simply/`](ports-simply/) |

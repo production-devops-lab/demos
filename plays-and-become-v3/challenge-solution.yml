@@ -1,0 +1,11 @@
+---
+# Lesson 12 challenge: a third play, for all servers, that writes /etc/motd as root.
+# Append it to site.yml, below the two plays.
+- name: Message of the day everywhere
+  hosts: all
+  become: true
+  tasks:
+    - name: Write /etc/motd
+      ansible.builtin.copy:
+        content: "Managed by Ansible\n"
+        dest: /etc/motd

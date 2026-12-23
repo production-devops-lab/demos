@@ -1,0 +1,11 @@
+---
+# Lesson 11 challenge: mkdir.yml made idempotent with the file module.
+# Run it twice: the second run says changed=0.
+- name: Prepare the data folder
+  hosts: web
+  become: true
+  tasks:
+    - name: Create the data folder
+      ansible.builtin.file:
+        path: /opt/acme-data
+        state: directory

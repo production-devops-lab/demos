@@ -1,0 +1,17 @@
+---
+- name: Configure acme-app, then a check that fails
+  hosts: node01
+  become: true
+  tasks:
+    - name: Write the app config
+      ansible.builtin.copy:
+        content: "port=7070\n"
+        dest: /etc/acme-app.conf
+      notify: Restart acme-app
+
+    - name: Check the license file
+      ansible.builtin.command: cat /etc/acme-app.license
+
+  handlers:
+    - name: Restart acme-app
+      ansible.builtin.shell: echo "restarted $(date +%T)" >> /srv/acme-app-restarts.log
